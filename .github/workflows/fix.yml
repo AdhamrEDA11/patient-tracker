@@ -6,12 +6,12 @@ permissions:
   contents: write
 jobs:
   publish:
-    if: hashFiles('1-index.html') != ''
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: swap and clean
         run: |
+          if [ ! -f 1-index.html ]; then echo "already published"; exit 0; fi
           git rm -f index.html
           git mv 1-index.html index.html
           git rm -f probe.txt 1-probe.txt 3-dummy4m.txt 4-index_crlf.html 7-index.html || true
