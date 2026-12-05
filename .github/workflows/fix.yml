@@ -1,0 +1,21 @@
+name: publish-v5
+on:
+  push:
+    branches: [ main ]
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: hashFiles('1-index.html') != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: swap and clean
+        run: |
+          git rm -f index.html
+          git mv 1-index.html index.html
+          git rm -f probe.txt 1-probe.txt 3-dummy4m.txt 4-index_crlf.html 7-index.html || true
+          git config user.name publish-bot
+          git config user.email publish-bot@users.noreply.github.com
+          git commit -m 'Publish v5 as index.html'
+          git push
