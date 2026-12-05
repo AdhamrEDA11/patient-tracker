@@ -870,6 +870,10 @@ body.is-locked{overflow:hidden}
 .asst__reset.is-asking{background:#FBE9E5;color:#9E3B29;border-color:#F0C7BE}
 .asst__reset.is-asking:hover{background:#F7DCD5;color:#8A2F1F;border-color:#E7B2A6}
 
+/* voice bar without an analyser (Android): pulse instead of a level meter */
+@keyframes micpulse { 0%,100% { width: 18%; } 50% { width: 78%; } }
+.mic-live__bar.is-pulse i { animation: micpulse 1.1s ease-in-out infinite; width: 40% !important; }
+
 </style>
 </head>
 <body>
@@ -3220,6 +3224,7 @@ body.is-locked{overflow:hidden}
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
   var IS_FILE = location.protocol === "file:";
   var micLive = null, micTimer = null, micRaf = null, micStream = null, micCtx = null, micRec = null, micSecs = 0;
+  var micSent = false, micErr = false;
 
   function micUI() {
     if (!foot) return;
@@ -3242,6 +3247,7 @@ body.is-locked{overflow:hidden}
     if (state !== "listening" && bar) bar.querySelector("i").style.width = "0%";
   }
   function micStop() {
+    if (micLive) { var pb = micLive.querySelector(".mic-live__bar"); if (pb) pb.classList.remove("is-pulse"); }
     if (micTimer) { clearInterval(micTimer); micTimer = null; }
     if (micRaf) { cancelAnimationFrame(micRaf); micRaf = null; }
     if (micRec) { try { micRec.stop(); } catch (e) {} micRec = null; }
@@ -3268,6 +3274,26 @@ body.is-locked{overflow:hidden}
     return "مش قادر أوصل للميكروفون (" + (n || "خطأ غير معروف") + "). اكتب سؤالك وأنا أجاوب.";
   }
 
+  function micClear() {
+    if (micLive && !micLive.classList.contains("is-err") && !micRec) micSet("off", "");
+  }
+  function micFinish() {
+    if (micErr || micSent) return;
+    var t = input ? input.value.trim() : "";
+    if (!t) {
+      micSet("noresult", "مسمعتش حاجة. جرّب تاني أو اكتب سؤالك.");
+      setTimeout(micClear, 8000);
+      return;
+    }
+    micSent = true;
+    micSet("done", "تمام، ببعت سؤالك…");
+    setTimeout(function () {
+      ask(t);
+      micSet("done", "اتبعته. لو مش هو اللي قصدته اكتبه بنفسك.");
+      setTimeout(micClear, 5000);
+    }, 380);
+  }
+
   if (micBtn) {
     if (IS_FILE) {
       /* a file:// page cannot reach the speech service in Chrome, so the button must not pretend */
@@ -3285,10 +3311,11 @@ body.is-locked{overflow:hidden}
       }
     } else {
       micBtn.addEventListener("click", function () {
-        if (micRec) { micStop(); micSet("off", ""); return; }
+        if (micRec) { var t2 = micRec; micRec = null; try { t2.stop(); } catch (e) {} micStop(); setTimeout(function () { micFinish(); }, 600); return; }
         micSet("asking", "بستأذن الميكروفون…");
         micBtn.classList.add("is-rec");
         var started = false;
+        micSent = false; micErr = false;
 
         function beginRecognition() {
           if (started) return;
@@ -3300,6 +3327,8 @@ body.is-locked{overflow:hidden}
             var m = Math.floor(micSecs / 60), s = micSecs % 60;
             micSet("listening", "بسمع… " + m + ":" + (s < 10 ? "0" : "") + s);
           }, 1000);
+          var pulseBar = micLive && micLive.querySelector(".mic-live__bar");
+          if (pulseBar && !micCtx) pulseBar.classList.add("is-pulse");
 
           try {
             micRec = new SR();
@@ -3307,30 +3336,54 @@ body.is-locked{overflow:hidden}
             micRec.interimResults = true;
             micRec.continuous = false;
             micRec.onresult = function (e) {
-              var txt = "";
-              for (var i = e.resultIndex; i < e.results.length; i++) txt += e.results[i][0].transcript;
+              var txt = "", final = false;
+              for (var i = e.resultIndex; i < e.results.length; i++) {
+                txt += e.results[i][0].transcript;
+                if (e.results[i].isFinal) final = true;
+              }
               if (input) {
                 input.value = txt.replace(/\s+/g, " ").trim();
                 autoGrow(); syncSend();
               }
-              micSet("done", "تمام، اتكتب سؤالك.");
+              if (final) {
+                if (micTimer) { clearInterval(micTimer); micTimer = null; }
+                micSet("done", "سمعتك. ببعت…");
+                setTimeout(function () { micFinish(); }, 220);
+              }
             };
             micRec.onerror = function (e) {
               var k = e && e.error;
+              if (k === "aborted") {
+                if (!micSent && !micErr) { micErr = true; micFail("التسجيل وقف قبل ما أسمع حاجة. جرّب تاني أو اكتب سؤالك."); }
+                else micStop();
+                return;
+              }
+              micErr = true;
               if (k === "no-speech") micFail("مسمعتش حاجة. قرّب من الميكروفون وجرب تاني.");
               else if (k === "network") micFail("خدمة تحويل الصوت لنص مش متاحة دلوقتي (محتاجة إنترنت). اكتب سؤالك وأنا أجاوب.");
               else if (k === "not-allowed" || k === "service-not-allowed") micFail(gumError({ name: "NotAllowedError" }));
-              else if (k === "aborted") { micStop(); micSet("off", ""); }
+              else if (k === "language-not-supported") micFail("اللغة العربية مش متثبتة على الجهاز للتحويل لنص. جرّب تقول السؤال بالإنجليزي، أو اكتبه.");
               else micFail("التسجيل وقف (" + (k || "خطأ") + "). اكتب سؤالك وأنا أجاوب.");
             };
-            micRec.onend = function () { if (micLive && micLive.classList.contains("is-err")) { micStop(); return; } micStop(); micSet("off", ""); };
+            micRec.onend = function () {
+              micRec = null;
+              if (micErr) { micStop(); return; }
+              micFinish();
+              micStop();
+            };
             micRec.start();
           } catch (err) {
             micFail("المتصفح رفض يبدأ التسجيل (" + ((err && err.name) || "خطأ") + "). اكتب سؤالك.");
           }
         }
 
-        if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+        var IS_ANDROID = /Android/i.test(navigator.userAgent || "");
+        if (IS_ANDROID) {
+          /* Android Chrome loses the gesture across the getUserMedia promise and fights the
+             recognizer for the microphone, so start recognition straight from the tap and
+             let the recognizer own the mic. The bar pulses instead of metering. */
+          beginRecognition();
+        } else if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
           navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
             micStream = stream;
             /* live level meter from the real microphone */
