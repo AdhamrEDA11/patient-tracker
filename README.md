@@ -62,3 +62,7 @@ The print stylesheet starts each part on a new page and prints every question in
 - **The app is not here.** This repository holds the analysis, the design and the guide built on them, not the Android source. No screen in it is a mock-up: the diagrams are the project's own.
 - **The project folder is not published.** The guide links to the Drive folder the work was delivered in; that link only opens for someone with access.
 - **The guide is in Egyptian Arabic.** Every other project here is in English, so the same work reads differently in this repository.
+
+---
+
+Code in this repository is [MIT licensed](LICENSE). The written documents and images are © 2026 Adham Reda.
