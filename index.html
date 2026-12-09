@@ -595,9 +595,14 @@ footer.site .drive-btn:hover{background:#fff}
 @media print{
   .topbar,.launcher,.chat,.chat-side,.lb,.cover::before,.contents{display:none!important}
   body{background:#fff;font-size:11pt}
-  section.block{padding:16pt 0;break-inside:auto}
+  .cover{break-after:page}
+  section.block{padding:16pt 0;break-inside:auto;break-before:page}
+  #overview{break-before:auto}
   .fig{break-inside:avoid;border-color:#ccc}
-  details{open:true}
+  /* every question in the bank prints with its answer, not collapsed behind a summary */
+  details::details-content{content-visibility:visible!important;display:block!important}
+  details > *{display:block!important}
+  details{border-color:#ccc}
   .plate__img{filter:none}
 }
 
