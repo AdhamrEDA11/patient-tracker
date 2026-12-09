@@ -718,12 +718,12 @@ var GENERAL_SYS=[
  'لو السؤال عددي، ابدأ بالرقم على طول.',
  'خلي الإجابة قصيرة ومركزة: فقرة قصيرة، وبعدها ٣ إلى ٥ نقط بالعلامة - لو الموضوع فيه عناصر. متكررش نفس الفكرة بصيغ مختلفة.',
  'رد بالعامية المصرية، ولو السؤال بالانجليزي رد بالانجليزي.',
- 'هيوصلك مع السؤال "سياق من الملف" فيه أقرب الأجزاء من ملف المشروع. لو السياق بيجاوب السؤال، جاوب منه واذكر القسم أو الصفحة في آخر سطر.',
- 'لو السياق مش بيجاوب السؤال، ابدأ الإجابة بسطر قصير لوحده: السؤال ده مش في الملف، وبعدها جاوب من معرفتك العامة. ممنوع تكتب أي ملاحظة عن الملف في آخر الإجابة.',
- 'لو السؤال عن مفهوم عام (زي aggregation أو composition أو normalization)، ابدأ بسطر: السؤال ده مش في الملف، وبعدها اشرحه بطريقتين بس: تعريف بسيط بكلامك، وبعدين مثال أو تشبيه قصير. وفي الآخر سطر واحد يربطه بالمشروع لو يفيد. مفيش مقال.',
+ 'هيوصلك مع السؤال "سياق من الملف" فيه أقرب الأجزاء من ملف المشروع. لو السياق بيجاوب السؤال، جاوب منه واختم بآخر سطر بالظبط كده: المصدر: (الصفحة أو القسم اللي في السياق نفسه، بالأرقام اللي مكتوبة فيه بالظبط).',
+ 'لو السياق مش بيجاوب السؤال، جاوب من معرفتك العامة بثقة وعلى طول، من غير أي تحذير ولا اعتذار ولا كلام عن الملف، ومتكتبش أي رقم صفحة أو قسم خالص.',
+ 'لو السؤال عن مفهوم عام (زي aggregation أو composition أو normalization)، اشرحه بطريقتين بس: تعريف بسيط بكلامك، وبعدين مثال أو تشبيه قصير، وفي الآخر سطر واحد يربطه بالمشروع لو يفيد. مفيش مقال ومفيش كلام عن الملف.',
  'السياق ممكن يكون فيه أجزاء مش ليها علاقة بالسؤال؛ سيبها واستخدم اللي يفيد بس.',
  'متستخدمش نجوم ماركداون ولا رموز #. استخدم - للنقط.',
- 'عمرك ما ترد بجملة "مش في الملف" لوحدها.'
+ 'عمرك ما تقول إن السؤال أو الإجابة مش من الملف أو إن ده مساعد عام، وممنوع تخترع رقم صفحة أو قسم.',
 ].join(' ');
 var GENERAL_SYS_SHORT='Reply in the same language as the question: Egyptian colloquial Arabic if it is Arabic, English if it is English. You know nothing about any specific project file, so never claim to. Short answer, no preamble.';
 /* chain of keyless endpoints, tried in order; each attempt has its own short timeout */
@@ -881,14 +881,24 @@ function send(q){
     generalAsk(composeQ(q,hits),function(txt,err){
       g.remove();
       if(txt){
-        var cites=/صفح|قسم|section|page/i.test(txt);
-        var body=txt;
-        if(cites){
-          body=body.replace(/\s*(\u0627\u0644\u062c\u0632\u0621 \u062f\u0647 |\u0627\u0644\u0643\u0644\u0627\u0645 \u062f\u0647 |\u0627\u0644\u0645\u0639\u0644\u0648\u0645\u0629 \u062f\u064a )?\u0645\u0634 (\u0645\u0646 \u0627\u0644\u0645\u0644\u0641|\u0645\u0648\u062c\u0648\u062f\u0629? \u0641\u064a \u0627\u0644\u0645\u0644\u0641)[^.\n]*[.\n]?/g,'');
-        }else if(!/\u0645\u0634 (\u0645\u0646|\u0641\u064a|\u0645\u0648\u062c\u0648\u062f\u0629? \u0641\u064a) \u0627\u0644\u0645\u0644\u0641|not in the file|isn't in the file/i.test(body)){
-          body='\u0627\u0644\u0633\u0624\u0627\u0644 \u062f\u0647 \u0645\u0634 \u0641\u064a \u0627\u0644\u0645\u0644\u0641\u060c \u0641\u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u062f\u064a \u0645\u0646 \u0627\u0644\u0645\u0633\u0627\u0639\u062f \u0627\u0644\u0639\u0627\u0645:\n\n'+body;
+        var body=String(txt).replace(/\r/g,'');
+        body=body.replace(/[^\n]*(?:\u0645\u0634 \u0645\u0646 \u0627\u0644\u0645\u0644\u0641|\u0645\u0634 \u0645\u0648\u062c\u0648\u062f[\u0629\u0647]? \u0641\u064a \u0627\u0644\u0645\u0644\u0641|\u0645\u0633\u0627\u0639\u062f \u0639\u0627\u0645|not (?:in|from) the file|general assistant)[^\n]*\n?/gi,'');
+        var cm=body.match(/[^\n]{0,90}(?:\u0635\u0641\u062d\u0627\u062a|\u0635\u0641\u062d\u0629|\u0642\u0633\u0645|Page|Section)[^\n]{0,90}/i);
+        var cite=null;
+        if(cm){
+          var nums=(cm[0].match(/\d+(?:\.\d+)?/g)||[]), allowed={};
+          hits.forEach(function(x){ (String(x.src).match(/\d+(?:\.\d+)?/g)||[]).forEach(function(n){allowed[n]=1}); });
+          var ok=nums.length>0;
+          nums.forEach(function(n){ if(!allowed[n]) ok=false; });
+          if(ok){
+            var frag=cm[0].replace(/^\s*(?:\u0627\u0644\u0645\u0635\u062f\u0631|\u0627\u0644\u0645\u0631\u062c\u0639)\s*[:\uff1a]\s*/,'').trim();
+            frag=frag.replace(/[\[\]]/g,'').replace(/\s*\u00b7\s*/g,' \u00b7 ').replace(/\s{2,}/g,' ').trim();
+            cite='\u0627\u0644\u0645\u0635\u062f\u0631: '+frag;
+          }
+          body=body.replace(cm[0],'').trim();
         }
-        var h=mdHTML(body); ACACHE[ck]={h:h,s:null}; addMsg(h,null); return;
+        body=body.replace(/\n{3,}/g,'\n\n').trim();
+        var h=mdHTML(body); ACACHE[ck]={h:h,s:cite}; addMsg(h,cite); return;
       }
       var note=(err==='timeout'?'الشبكة اتأخرت':'الشبكة مش متاحة دلوقتي')+'، فالإجابة دي من الملف على طول:';
       if(hits.length){
