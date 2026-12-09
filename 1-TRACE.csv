@@ -1,0 +1,598 @@
+row,section,pdf_page,figure,kind,sentence
+1,s-1-1,3,,prose,المشروع تطبيق أندرويد اسمه Android Patient Tracker بيحوّل شغل العيادة من ورق لنظام: الدكتور بيدير سجلات المرضى والروشتة، المريض بيحجز المواعيد ويدفع، والأدمن بيدير الحسابات والمواعيد.
+2,s-1-1,3,,prose,الدكتور بيشوف بيانات المريض والسجل الطبي، ويضيف أو يعدّل السجل، ويكتب الدوا.
+3,s-1-1,3,,prose,المريض بيعمل حساب، ويشوف ويعدّل بياناته، ويشوف الدوا بتاعه، ويحجز أو يلغي أو يغيّر ميعاد، ويدفع كاش أو بالكارت.
+4,s-1-1,3,,prose,الأدمن بيعمل حسابات الدكاترة ويدير المواعيد.
+5,s-1-1,3,,prose,الهدف الأساسي إن السجلات الورقية تتحول لنظام منظّم يخلّي بيانات المريض سهلة الوصول والتحديث.
+6,s-1-2,3,,prose,التطبيق معمول لعيادة واحدة.
+7,s-1-2,3,,prose,كل مستخدم بيدخل بحساب، وبيشوف بس وظايف الدور بتاعه.
+8,s-1-2,3,,prose,المريض له حساب شخصي فيه بياناته والدوا المتوصّف له والمواعيد.
+9,s-1-2,3,,prose,الدكتور له الجزء الطبي: بيانات المريض والسجل الطبي والروشتة.
+10,s-1-2,3,,prose,الأدمن بيحافظ على الحسابات ودفتر المواعيد، من إنشاء الحسابات لحد الجدولة والتأكيد.
+11,s-1-2,3,,prose,المريض بيحجز بعد ما يتأكد من المتاح، والأدمن بيأكّد ويدّي التاريخ والوقت والمكان.
+12,s-1-3,3,,prose,01 Patient Profile Management تسجيل ودخول مع تحقق (validation).
+13,s-1-3,3,,prose,المريض بيحفظ بياناته الشخصية: الاسم، اسم المستخدم، الإيميل، تاريخ الميلاد، النوع، التليفون، ويقدر يشوفها ويعدّلها.
+14,s-1-3,3,,prose,02 Appointments and Payment المريض بيدوّر على دكتور، يختار ميعاد متاح، ويحجز.
+15,s-1-3,3,,prose,الأدمن بيأكّد، والمريض بيشوف التاريخ والوقت والمكان.
+16,s-1-3,3,,prose,الدفع بالكارت جوه التطبيق أو كاش في العيادة.
+17,s-1-3,3,,prose,03 Medical Records and Medication الدكتور بيشوف بيانات المريض، ويضيف أو يعدّل السجل الطبي، ويكتب الدوا.
+18,s-1-3,3,,prose,المريض بيشوف الدوا المتوصّف له.
+19,s-1-3,3,,prose,04 Administration الأدمن بيعمل ويدير حسابات المرضى والدكاترة، وبيتعامل مع المواعيد: الجدولة والتأكيد.
+20,s-2-1,4,,prose,المشروع بيسلّم تطبيق أندرويد بيدير بيانات المرضى وينظّم شغل العيادة، والأهداف أربعة: يساعد الدكتور يشوف بيانات المريض وسجله ويكتب الدوا.
+21,s-2-1,4,,prose,يخلّي المريض يعدّل بياناته، يشوف الدوا، يحجز أو يغيّر ميعاد، ويدفع.
+22,s-2-1,4,,prose,يخلّي الأدمن يدير الحسابات والمواعيد.
+23,s-2-1,4,,prose,يخزّن بيانات المريض بأمان ويخلّيها سهلة الوصول والتحديث.
+24,s-2-2,4,,prose,Stakeholder دوره Patient بيسجّل، يعدّل بياناته، يشوف الدوا، يحجز أو يلغي أو يغيّر الميعاد، ويدفع.
+25,s-2-2,4,,prose,Doctor بيشوف بيانات المريض، يكتب الدوا، ويحافظ على السجل الطبي.
+26,s-2-2,4,,prose,Administrator بيدير الحسابات والمواعيد.
+27,s-2-3,4,,prose,المتطلبات مكتوبة في الملف في عمودين: الأول وظايف المستخدم، والتاني شروط الجودة اللي النظام لازم يحققها.
+28,s-2-3,4,,prose,وظايف المستخدم تسجيل مع تحقق من الإيميل والباسورد.
+29,s-2-3,4,,prose,دخول مع التحقق من اسم المستخدم والباسورد.
+30,s-2-3,4,,prose,شوف وتعديل البيانات الشخصية (المريض).
+31,s-2-3,4,,prose,شوف الدوا (المريض).
+32,s-2-3,4,,prose,دوّر على دكتور، شوف المواعيد المتاحة، احجز، الغي، أو غيّر (المريض).
+33,s-2-3,4,,prose,ادفع بالكارت في التطبيق أو كاش في العيادة (المريض).
+34,s-2-3,4,,prose,شوف بيانات المريض، اكتب الدوا، أضف أو عدّل السجلات (الدكتور).
+35,s-2-3,4,,prose,دير الحسابات والمواعيد (الأدمن).
+36,s-2-3,4,,prose,شروط النظام وصول سريع لبيانات المريض في قاعدة البيانات.
+37,s-2-3,4,,prose,تخزين آمن لبيانات المريض.
+38,s-2-3,4,,prose,كل دور بيشوف بس الوظايف بتاعته بعد الدخول.
+39,s-2-4,4,,prose,Technical feasibility النظام تطبيق أندرويد بيخزّن بيانات المرضى والسجلات الطبية في قاعدة بيانات (شوف الـ Entity Relationship Diagram)، وباستخدام تقنيات أندرويد وقواعد بيانات قياسية.
+40,s-2-4,4,,prose,Operational feasibility النظام له تلات أدوار واضحة (patient و doctor و administrator)، وكل دور له مجموعة وظايف صغيرة ومحددة.
+41,s-2-4,4,,prose,Economic feasibility النظام معمول بأدوات الفريق بيستخدمها أصلاً، وبيشتغل على جهاز الأندرويد اللي العيادة عندها، فمش محتاج أجهزة جديدة.
+42,s-roles,4,,prose,النظام كله قايم على تلات أدوار، وكل دور بيشوف الوظايف بتاعته بس بعد الدخول.
+43,s-roles,4,,prose,الجدول ده بيجمع كل حاجة الملف بيقولها عن كل دور في مكان واحد، عشان تقدر ترد بسرعة لو الامتحان سأل «مين بيعمل إيه».
+44,s-roles,4,,prose,Patient المريض بيعمل حساب مع تحقق، يدخل، يشوف ويعدّل بياناته، يشوف الدوا، يدوّر على دكتور ويحجز، يلغي أو يغيّر الميعاد، يرفع نتيجة تحاليل، ويدفع كاش أو كارت.
+45,s-roles,4,,prose,Doctor الدكتور بيدخل، يدوّر على المريض ويشوف بياناته وسجله الطبي، يكتب الدوا، يضيف أو يعدّل السجل الطبي، ويشوف جدول مواعيده.
+46,s-roles,4,,prose,Administrator الأدمن بيدخل، يدير حسابات المرضى والدكاترة (وبيحط الباسورد المبدئي للدكتور)، ويدير المواعيد: يجدول ويأكّد ويدّي التاريخ والوقت والمكان.
+47,s-roles,4,,prose,الملف بيقول صريح إن الـ Logout بينهي الجلسة ومش حالة استخدام مستقلة، فمش هتلاقيها في مخطط حالات الاستخدام.
+48,s-dec,28,,prose,الملف بيقول في وصف مخطط الكلاسات وفي وصف الـ ERD قرارات تصميم صريحة، وكل قرار منها معاه البديل اللي اترفض.
+49,s-dec,28,,prose,دي أقوى حاجة تقولها في المناقشة، لأنها بتوضّح إنك فكرت في البديل واخترت.
+50,s-dec,28,,prose,القرارات الصريحة في الملف ستة ، وكل واحد فيهم معاه البديل اللي اترفض.
+51,s-dec,28,,prose,01 مفيش Class اسمه User كل دور له كلاس لوحده: Patient و Doctor و Administrator .
+52,s-dec,28,,prose,البديل المرفوض: كلاس User واحد مشترك ووراثة أو حقل نوع.
+53,s-dec,28,,prose,الاختيار ده بيمنع إن دور يشوف بيانات دور تاني، وكل كلاس بياخد الخصائص اللي بتخصه بس.
+54,s-dec,28,,prose,02 مفيش Class اسمه Slot المواعيد المتاحة مش مخزّنة كسجلات، لكن مشتقّة من المواعيد الموجودة.
+55,s-dec,28,,prose,البديل المرفوض: كلاس Slot بيتخزّن لكل فترة.
+56,s-dec,28,,prose,الاختيار ده بيمنع تعارض المواعيد من أصله، لأن مفيش جدول ميعاد مكرر يتزامن مع المواعيد.
+57,s-dec,28,,prose,03 الدوا بيحفظ الاسم بس كلاس Medication فيه medicationID و name بس.
+58,s-dec,28,,prose,الجرعة والتعليمات بتتخزّن مع Prescription ومعاها doctorID و patientID و medicationID .
+59,s-dec,28,,prose,البديل المرفوض: الجرعة على الدوا نفسه، وده كان هيخلي نفس الدوا له جرعة واحدة لكل المرضى.
+60,s-dec,28,,prose,04 الباسورد متخزّن مشفّر، وبيانات الكارت مش متخزّنة الملف بينص إن الباسوردات بتتخزّن hashed، وبيانات الكارت مش بتتخزّن خالص.
+61,s-dec,28,,prose,ده قرار أمني مقصود، وبيتفق مع إن مفيش كلاس Payment في مخطط الكلاسات: حالة الدفع وطريقته متخزّنة على Appointment .
+62,s-dec,28,,prose,05 الدفع الكاش بيسيب الحالة Pending الكاش بيتسجل Pending لحد ما يتدفع في العيادة، والكارت بيتسجل Paid .
+63,s-dec,28,,prose,البديل المرفوض: اعتبار الحجز مدفوع بمجرد التأكيد، وده كان بيخلّي العيادة مش عارفة مين لسه هيدفع.
+64,s-dec,28,,prose,06 التحقق من الحساب بكود على الإيميل التسجيل بيمشي على Validation وبعدها كود تحقق يتفتح على الإيميل، والحساب بيفضل pending verification لحد ما الكود يتأكد.
+65,s-dec,28,,prose,البديل المرفوض: تفعيل الحساب بمجرد التسجيل، وده كان بيسيب حسابات بإيميلات مش حقيقية.
+66,s-2-5,5,,prose,المشروع اشتغل من 18 نوفمبر لـ 5 ديسمبر 2026 على خمس مراحل: Planning و Analysis و Design و Documentation و Review.
+67,s-2-5,5,,prose,الجدول بيسرد كل تاسك بمدة وتاريخ بداية ونهاية، والشكل اللي بعده بيعرض نفس الجدول بارات محسوبة بالأيام من 18 نوفمبر، فبتشوف التداخل بسرعة زي مخططات الحالة والـ Entity Relationship Diagram.
+68,s-2-5,5,,prose,المدد في الجدول مجموعها 20 يوم جوه فترة 18 يوم، لأن 29 نوفمبر و1 ديسمبر فيهم تاسكين في نفس اليوم.
+69,s-2-5,5,,prose,كل صف لوحده صح (المدة = النهاية − البداية + 1)، لكن مجموع المدد مش طول المشروع.
+70,s-2-5,5,,prose,المدد في الجدول مجموعها 20 يوم جوه فترة 18 يوم، لأن 29 نوفمبر و1 ديسمبر فيهم تاسكين في نفس اليوم.
+71,s-2-5,5,,prose,كل صف لوحده صح (المدة = النهاية − البداية + 1)، لكن مجموع المدد مش طول المشروع.
+72,note,-,,guide,من الملف: كل رقم واسم وعلاقة وكل قرار تصميم وكل جملة موثّقة في TRACE.csv متاخدة من ملف المشروع النهائي (37 صفحة)، والأشكال معاد رسمها من ملفات drawio الأصلية.
+73,note,-,,guide,من الدليل: شرح إزاي تقرا المخططات.
+74,note,-,,guide,معاني الرموز زي «شرط لازم يتحقق قبل ما الحالة تبدأ»، «المسار الطبيعي خطوة بخطوة»، «الحالة النهائية»، وطريقة قراءة البارات في الجانت.
+75,note,-,,guide,دي إضافة من الدليل مش كلام الملف، ومعلّمة في TRACE.csv بـ kind=guide.
+76,s-fig,5,Figure 1 — Gantt Chart - Task Dates 18 November - 5 December 2026,caption,Gantt Chart - Task Dates 18 November - 5 December 2026
+77,s-fig,5,Figure 1 — Gantt Chart - Task Dates 18 November - 5 December 2026,element,Days from 18 Nov 2026: المحور الأفقي: كل رقم يوم من بداية المشروع، من 0 لـ 18.
+78,s-fig,5,Figure 1 — Gantt Chart - Task Dates 18 November - 5 December 2026,element,"Project scope, objectives and stakeholders: بار من يوم 0 لـ 2."
+79,s-fig,5,Figure 1 — Gantt Chart - Task Dates 18 November - 5 December 2026,element,System requirements: من 2 لـ 4.
+80,s-fig,5,Figure 1 — Gantt Chart - Task Dates 18 November - 5 December 2026,element,Feasibility study: من 4 لـ 5.
+81,s-fig,5,Figure 1 — Gantt Chart - Task Dates 18 November - 5 December 2026,element,Use case diagram and use case descriptions: من 5 لـ 7.
+82,s-fig,5,Figure 1 — Gantt Chart - Task Dates 18 November - 5 December 2026,element,Activity diagrams: من 7 لـ 9.
+83,s-fig,5,Figure 1 — Gantt Chart - Task Dates 18 November - 5 December 2026,element,Data flow diagrams: من 9 لـ 10.
+84,s-fig,5,Figure 1 — Gantt Chart - Task Dates 18 November - 5 December 2026,element,Class diagram: من 10 لـ 12.
+85,s-fig,5,Figure 1 — Gantt Chart - Task Dates 18 November - 5 December 2026,element,Sequence diagrams: من 12 لـ 14.
+86,s-fig,5,Figure 1 — Gantt Chart - Task Dates 18 November - 5 December 2026,element,State diagrams: من 14 لـ 15.
+87,s-fig,5,Figure 1 — Gantt Chart - Task Dates 18 November - 5 December 2026,element,Entity relationship diagram: من 15 لـ 17.
+88,s-fig,5,Figure 1 — Gantt Chart - Task Dates 18 November - 5 December 2026,element,Report writing and formatting: من 17 لـ 18.
+89,s-fig,5,Figure 1 — Gantt Chart - Task Dates 18 November - 5 December 2026,element,Review and final version: بار قصير عند 18.
+90,s-fig,6,Figure 2 — Use Case Diagram,caption,Use Case Diagram
+91,s-fig,6,Figure 2 — Use Case Diagram,element,Android Patient Tracker: حدود النظام: المستطيل اللي جواه كل حالات الاستخدام.
+92,s-fig,6,Figure 2 — Use Case Diagram,element,Patient: الفاعل الأساسي في أغلب الحالات: التسجيل والدخول وبياناته والدوا والحجز والإلغاء والتحاليل والدفع.
+93,s-fig,6,Figure 2 — Use Case Diagram,element,Doctor: بيوصله: عرض بيانات المريض، كتابة الدوا، إضافة وتعديل السجل الطبي، وجدول المواعيد.
+94,s-fig,6,Figure 2 — Use Case Diagram,element,Administrator: بيوصله: إدارة الحسابات وإدارة المواعيد.
+95,s-fig,6,Figure 2 — Use Case Diagram,element,Sign up: حالة استخدام المريض، وبتستدعي Validation.
+96,s-fig,6,Figure 2 — Use Case Diagram,element,Validation: مضمّنة في التسجيل بـ «include»: تحقق الإيميل والباسورد وكود التحقق.
+97,s-fig,6,Figure 2 — Use Case Diagram,element,Login: الدخول، وبتستدعي Verify user name and password.
+98,s-fig,6,Figure 2 — Use Case Diagram,element,Verify user name and password: مضمّنة في الدخول بـ «include».
+99,s-fig,6,Figure 2 — Use Case Diagram,element,View/Update personal details: عرض وتعديل بيانات المريض.
+100,s-fig,6,Figure 2 — Use Case Diagram,element,View medication: عرض الدوا المتوصّف.
+101,s-fig,6,Figure 2 — Use Case Diagram,element,Book appointments: حجز ميعاد.
+102,s-fig,6,Figure 2 — Use Case Diagram,element,Cancel/Reschedule Appointment: إلغاء أو تغيير ميعاد.
+103,s-fig,6,Figure 2 — Use Case Diagram,element,Upload Lab Results: رفع نتيجة تحاليل.
+104,s-fig,6,Figure 2 — Use Case Diagram,element,Payment: الدفع، وبتستدعي Cash/Card Payment.
+105,s-fig,6,Figure 2 — Use Case Diagram,element,Cash/Card Payment: طريقة الدفع: كاش أو كارت.
+106,s-fig,6,Figure 2 — Use Case Diagram,element,Enter Card Details: بتـ«extend» الدفع بالكارت: بتظهر بس لو اختار كارت.
+107,s-fig,6,Figure 2 — Use Case Diagram,element,View patient details: للدكتور: عرض بيانات المريض.
+108,s-fig,6,Figure 2 — Use Case Diagram,element,Prescribe medication: للدكتور: كتابة الدوا.
+109,s-fig,6,Figure 2 — Use Case Diagram,element,Add/Update medical records: للدكتور: إضافة أو تعديل السجل الطبي.
+110,s-fig,6,Figure 2 — Use Case Diagram,element,View Appointment Schedule: للدكتور: عرض جدول مواعيده.
+111,s-fig,6,Figure 2 — Use Case Diagram,element,Manage accounts: للأدمن: إدارة الحسابات.
+112,s-fig,6,Figure 2 — Use Case Diagram,element,Manage Appointments: للأدمن: إدارة المواعيد.
+113,s-fig,13,Figure 3 — Activity Diagram: Sign Up,caption,Activity Diagram: Sign Up
+114,s-fig,13,Figure 3 — Activity Diagram: Sign Up,element,App registration: note: الحدث اللي بدأ النشاط.
+115,s-fig,13,Figure 3 — Activity Diagram: Sign Up,element,App access: أول خطوة: المستخدم دخل التطبيق.
+116,s-fig,13,Figure 3 — Activity Diagram: Sign Up,element,Sign Up: شاشة التسجيل.
+117,s-fig,13,Figure 3 — Activity Diagram: Sign Up,element,Validation: التحقق من البيانات.
+118,s-fig,13,Figure 3 — Activity Diagram: Sign Up,element,Is valid?: قرار: البيانات صح؟
+119,s-fig,13,Figure 3 — Activity Diagram: Sign Up,element,No: مسار الرجوع من القرار لـ Sign Up.
+120,s-fig,13,Figure 3 — Activity Diagram: Sign Up,element,Yes: المسار اللي بيكمّل.
+121,s-fig,13,Figure 3 — Activity Diagram: Sign Up,element,Sign up successfully: note: النتيجة، وبعدها نهاية النشاط.
+122,s-fig,14,Figure 4 — Activity Diagram: Login,caption,Activity Diagram: Login
+123,s-fig,14,Figure 4 — Activity Diagram: Login,element,User Login: note: الحدث اللي بدأ النشاط.
+124,s-fig,14,Figure 4 — Activity Diagram: Login,element,App access: المستخدم فتح التطبيق.
+125,s-fig,14,Figure 4 — Activity Diagram: Login,element,Log in: شاشة الدخول.
+126,s-fig,14,Figure 4 — Activity Diagram: Login,element,Verify username and password: التحقق من بيانات الدخول.
+127,s-fig,14,Figure 4 — Activity Diagram: Login,element,Is valid?: قرار.
+128,s-fig,14,Figure 4 — Activity Diagram: Login,element,No: رجوع لشاشة الدخول.
+129,s-fig,14,Figure 4 — Activity Diagram: Login,element,Yes: كمّل.
+130,s-fig,14,Figure 4 — Activity Diagram: Login,element,Access main App: الدخول للتطبيق الأساسي.
+131,s-fig,14,Figure 4 — Activity Diagram: Login,element,Login successfully: note: النتيجة، ثم نهاية النشاط.
+132,s-fig,15,Figure 5 — Activity Diagram: View/Update personal details,caption,Activity Diagram: View/Update personal details
+133,s-fig,15,Figure 5 — Activity Diagram: View/Update personal details,element,Patient: note: الفاعل.
+134,s-fig,15,Figure 5 — Activity Diagram: View/Update personal details,element,View/update personal details: الخطوة الأولى: فتح البيانات.
+135,s-fig,15,Figure 5 — Activity Diagram: View/Update personal details,element,verify password?: قرار: الباسورد صح؟
+136,s-fig,15,Figure 5 — Activity Diagram: View/Update personal details,element,No: رجوع لإعادة المحاولة.
+137,s-fig,15,Figure 5 — Activity Diagram: View/Update personal details,element,Yes: كمّل.
+138,s-fig,15,Figure 5 — Activity Diagram: View/Update personal details,element,View / update account data: عرض أو تعديل البيانات.
+139,s-fig,15,Figure 5 — Activity Diagram: View/Update personal details,element,Log out: note: إنهاء الجلسة، ثم نهاية النشاط.
+140,s-fig,16,Figure 6 — Activity Diagram: Patient View Medication,caption,Activity Diagram: Patient View Medication
+141,s-fig,16,Figure 6 — Activity Diagram: Patient View Medication,element,Patient: note: الفاعل.
+142,s-fig,16,Figure 6 — Activity Diagram: Patient View Medication,element,View medication: فتح قايمة الدوا.
+143,s-fig,16,Figure 6 — Activity Diagram: Patient View Medication,element,View name and read instructions: شوف الاسم واقرا التعليمات.
+144,s-fig,16,Figure 6 — Activity Diagram: Patient View Medication,element,Log out: note: نهاية الجلسة.
+145,s-fig,17,Figure 7 — Activity Diagram: Book Appointment,caption,Activity Diagram: Book Appointment
+146,s-fig,17,Figure 7 — Activity Diagram: Book Appointment,element,Patient: note: الفاعل.
+147,s-fig,17,Figure 7 — Activity Diagram: Book Appointment,element,check doctor availability and date: التأكد من توفر الدكتور والتواريخ.
+148,s-fig,17,Figure 7 — Activity Diagram: Book Appointment,element,Book appointment: تأكيد الحجز.
+149,s-fig,17,Figure 7 — Activity Diagram: Book Appointment,element,Log out: note: نهاية الجلسة.
+150,s-fig,18,Figure 8 — Activity Diagram: Patient Cancel/Reschedule Appointments,caption,Activity Diagram: Patient Cancel/Reschedule Appointments
+151,s-fig,18,Figure 8 — Activity Diagram: Patient Cancel/Reschedule Appointments,element,Patient: note: الفاعل.
+152,s-fig,18,Figure 8 — Activity Diagram: Patient Cancel/Reschedule Appointments,element,select appointment: اختيار الميعاد.
+153,s-fig,18,Figure 8 — Activity Diagram: Patient Cancel/Reschedule Appointments,element,Cancel or reschedule?: القرار الأساسي في المخطط.
+154,s-fig,18,Figure 8 — Activity Diagram: Patient Cancel/Reschedule Appointments,element,Cancel appointment: مسار الإلغاء.
+155,s-fig,18,Figure 8 — Activity Diagram: Patient Cancel/Reschedule Appointments,element,Reschedule appointment: مسار التغيير.
+156,s-fig,18,Figure 8 — Activity Diagram: Patient Cancel/Reschedule Appointments,element,select new date and time: اختيار التاريخ والوقت الجديد (جوه مسار التغيير).
+157,s-fig,18,Figure 8 — Activity Diagram: Patient Cancel/Reschedule Appointments,element,Log out: نقطة تجميع المسارين، ثم نهاية الجلسة.
+158,s-fig,19,Figure 9 — Activity Diagram: Patient Upload Lab Results,caption,Activity Diagram: Patient Upload Lab Results
+159,s-fig,19,Figure 9 — Activity Diagram: Patient Upload Lab Results,element,Patient: note: الفاعل.
+160,s-fig,19,Figure 9 — Activity Diagram: Patient Upload Lab Results,element,Choose lab result file: اختيار الملف.
+161,s-fig,19,Figure 9 — Activity Diagram: Patient Upload Lab Results,element,Upload Lab Results: رفع الملف.
+162,s-fig,19,Figure 9 — Activity Diagram: Patient Upload Lab Results,element,Log out: note: نهاية الجلسة.
+163,s-fig,20,Figure 10 — Activity Diagram: Patient Payment,caption,Activity Diagram: Patient Payment
+164,s-fig,20,Figure 10 — Activity Diagram: Patient Payment,element,Patient: note: الفاعل.
+165,s-fig,20,Figure 10 — Activity Diagram: Patient Payment,element,Payment method?: قرار: كاش ولا كارت؟
+166,s-fig,20,Figure 10 — Activity Diagram: Patient Payment,element,Cash: مسار الكاش.
+167,s-fig,20,Figure 10 — Activity Diagram: Patient Payment,element,Cash will be paid at the clinic: note: الكاش بيتدفع في العيادة.
+168,s-fig,20,Figure 10 — Activity Diagram: Patient Payment,element,Card: مسار الكارت.
+169,s-fig,20,Figure 10 — Activity Diagram: Patient Payment,element,Enter cardholder name: اسم صاحب الكارت.
+170,s-fig,20,Figure 10 — Activity Diagram: Patient Payment,element,Enter card: رقم الكارت.
+171,s-fig,20,Figure 10 — Activity Diagram: Patient Payment,element,Enter expiration date: تاريخ الانتهاء.
+172,s-fig,20,Figure 10 — Activity Diagram: Patient Payment,element,Valid card?: قرار: الكارت صحيح؟
+173,s-fig,20,Figure 10 — Activity Diagram: Patient Payment,element,No: رجوع لإدخال بيانات الكارت تاني.
+174,s-fig,20,Figure 10 — Activity Diagram: Patient Payment,element,Yes: كمّل.
+175,s-fig,20,Figure 10 — Activity Diagram: Patient Payment,element,Confirm Payment: تأكيد الدفع.
+176,s-fig,20,Figure 10 — Activity Diagram: Patient Payment,element,Log out: نهاية الجلسة.
+177,s-fig,21,Figure 11 — Activity Diagram: Doctor View Patient Details,caption,Activity Diagram: Doctor View Patient Details
+178,s-fig,21,Figure 11 — Activity Diagram: Doctor View Patient Details,element,Doctor: note: الفاعل.
+179,s-fig,21,Figure 11 — Activity Diagram: Doctor View Patient Details,element,Search patient: البحث.
+180,s-fig,21,Figure 11 — Activity Diagram: Doctor View Patient Details,element,Select patient: اختيار المريض.
+181,s-fig,21,Figure 11 — Activity Diagram: Doctor View Patient Details,element,Patient found?: قرار.
+182,s-fig,21,Figure 11 — Activity Diagram: Doctor View Patient Details,element,No: رجوع للبحث.
+183,s-fig,21,Figure 11 — Activity Diagram: Doctor View Patient Details,element,Yes: كمّل.
+184,s-fig,21,Figure 11 — Activity Diagram: Doctor View Patient Details,element,View patient details: عرض التفاصيل.
+185,s-fig,21,Figure 11 — Activity Diagram: Doctor View Patient Details,element,Name and date of birth: فرع أول من العرض.
+186,s-fig,21,Figure 11 — Activity Diagram: Doctor View Patient Details,element,Medical records: فرع تاني، بيتجمع مع الأول قبل النهاية.
+187,s-fig,21,Figure 11 — Activity Diagram: Doctor View Patient Details,element,Log out: نهاية الجلسة.
+188,s-fig,22,Figure 12 — Activity Diagram: Doctor Prescribe Medication,caption,Activity Diagram: Doctor Prescribe Medication
+189,s-fig,22,Figure 12 — Activity Diagram: Doctor Prescribe Medication,element,Doctor Log in: دخول الدكتور.
+190,s-fig,22,Figure 12 — Activity Diagram: Doctor Prescribe Medication,element,View Patient List: قايمة المرضى.
+191,s-fig,22,Figure 12 — Activity Diagram: Doctor Prescribe Medication,element,Select patient: اختيار المريض.
+192,s-fig,22,Figure 12 — Activity Diagram: Doctor Prescribe Medication,element,View Patient Medical Records: عرض السجل الطبي.
+193,s-fig,22,Figure 12 — Activity Diagram: Doctor Prescribe Medication,element,Review Patient Condition: مراجعة الحالة.
+194,s-fig,22,Figure 12 — Activity Diagram: Doctor Prescribe Medication,element,Prescribe Medication: كتابة الدوا.
+195,s-fig,22,Figure 12 — Activity Diagram: Doctor Prescribe Medication,element,Enter Medication Details: تفاصيل الدوا (الجرعة والتعليمات).
+196,s-fig,22,Figure 12 — Activity Diagram: Doctor Prescribe Medication,element,Save Prescription: حفظ الروشتة.
+197,s-fig,22,Figure 12 — Activity Diagram: Doctor Prescribe Medication,element,Update Medical Records: تحديث السجل الطبي.
+198,s-fig,23,Figure 13 — Activity Diagram: Doctor Add/Update Medical Records,caption,Activity Diagram: Doctor Add/Update Medical Records
+199,s-fig,23,Figure 13 — Activity Diagram: Doctor Add/Update Medical Records,element,Doctor: note: الفاعل.
+200,s-fig,23,Figure 13 — Activity Diagram: Doctor Add/Update Medical Records,element,Add / Update medical records: الخطوة الأولى.
+201,s-fig,23,Figure 13 — Activity Diagram: Doctor Add/Update Medical Records,element,Enter diagnosis / previous injuries / existing diseases: التشخيص، الإصابات السابقة، الأمراض الموجودة.
+202,s-fig,23,Figure 13 — Activity Diagram: Doctor Add/Update Medical Records,element,Log out: نهاية الجلسة.
+203,s-fig,24,Figure 14 — Activity Diagram: Doctor View Appointments Schedule,caption,Activity Diagram: Doctor View Appointments Schedule
+204,s-fig,24,Figure 14 — Activity Diagram: Doctor View Appointments Schedule,element,Doctor Log in: دخول الدكتور.
+205,s-fig,24,Figure 14 — Activity Diagram: Doctor View Appointments Schedule,element,Open Appointment Schedule: فتح جدول المواعيد.
+206,s-fig,24,Figure 14 — Activity Diagram: Doctor View Appointments Schedule,element,Select Date: اختيار التاريخ.
+207,s-fig,24,Figure 14 — Activity Diagram: Doctor View Appointments Schedule,element,Retrieve Appointments: جلب المواعيد.
+208,s-fig,24,Figure 14 — Activity Diagram: Doctor View Appointments Schedule,element,Display Appointment List: عرض قايمة المواعيد.
+209,s-fig,24,Figure 14 — Activity Diagram: Doctor View Appointments Schedule,element,View Appointment Details: عرض تفاصيل الميعاد.
+210,s-fig,24,Figure 14 — Activity Diagram: Doctor View Appointments Schedule,element,More Appointment?: قرار التكرار.
+211,s-fig,24,Figure 14 — Activity Diagram: Doctor View Appointments Schedule,element,Yes: يرجع يعرض تفاصيل ميعاد تاني.
+212,s-fig,24,Figure 14 — Activity Diagram: Doctor View Appointments Schedule,element,No: نهاية الفلو.
+213,s-fig,25,Figure 15 — Activity Diagram: Admin Manage Accounts,caption,Activity Diagram: Admin Manage Accounts
+214,s-fig,25,Figure 15 — Activity Diagram: Admin Manage Accounts,element,Administrator: note: الفاعل.
+215,s-fig,25,Figure 15 — Activity Diagram: Admin Manage Accounts,element,Manage Accounts: الخطوة الأولى.
+216,s-fig,25,Figure 15 — Activity Diagram: Admin Manage Accounts,element,Doctor or patient?: قرار: نوع الحساب.
+217,s-fig,25,Figure 15 — Activity Diagram: Admin Manage Accounts,element,Patient: فرع المريض.
+218,s-fig,25,Figure 15 — Activity Diagram: Admin Manage Accounts,element,Check patient registration: التأكد من التسجيل.
+219,s-fig,25,Figure 15 — Activity Diagram: Admin Manage Accounts,element,Registered?: قرار.
+220,s-fig,25,Figure 15 — Activity Diagram: Admin Manage Accounts,element,No: لازم يتعمل حساب.
+221,s-fig,25,Figure 15 — Activity Diagram: Admin Manage Accounts,element,Create Patient Account: إنشاء حساب المريض.
+222,s-fig,25,Figure 15 — Activity Diagram: Admin Manage Accounts,element,Create a unique patient ID: كود مريض فريد.
+223,s-fig,25,Figure 15 — Activity Diagram: Admin Manage Accounts,element,Doctor: فرع الدكتور.
+224,s-fig,25,Figure 15 — Activity Diagram: Admin Manage Accounts,element,Create Doctor Account: إنشاء حساب الدكتور.
+225,s-fig,25,Figure 15 — Activity Diagram: Admin Manage Accounts,element,Set initial password: الباسورد المبدئي.
+226,s-fig,25,Figure 15 — Activity Diagram: Admin Manage Accounts,element,Yes: لو المريض مسجل خلاص، المسار بينضم للنهاية.
+227,s-fig,25,Figure 15 — Activity Diagram: Admin Manage Accounts,element,Log out: نهاية الجلسة.
+228,s-fig,26,Figure 16 — Activity Diagram: Admin Manage Appointments,caption,Activity Diagram: Admin Manage Appointments
+229,s-fig,26,Figure 16 — Activity Diagram: Admin Manage Appointments,element,Administrator: note: الفاعل.
+230,s-fig,26,Figure 16 — Activity Diagram: Admin Manage Appointments,element,Manage appointments: الخطوة الأولى.
+231,s-fig,26,Figure 16 — Activity Diagram: Admin Manage Appointments,element,Check doctor available?: قرار: الدكتور متاح؟
+232,s-fig,26,Figure 16 — Activity Diagram: Admin Manage Appointments,element,Scheduling: الجدولة.
+233,s-fig,26,Figure 16 — Activity Diagram: Admin Manage Appointments,element,Is the appointment available?: قرار: الميعاد متاح؟
+234,s-fig,26,Figure 16 — Activity Diagram: Admin Manage Appointments,element,Confirmation: تأكيد الميعاد.
+235,s-fig,26,Figure 16 — Activity Diagram: Admin Manage Appointments,element,Cancel: إلغاء الميعاد.
+236,s-fig,26,Figure 16 — Activity Diagram: Admin Manage Appointments,element,Log out: نهاية الجلسة.
+237,s-fig,27,Figure 17 — Data Flow Diagram: Level 0,caption,Data Flow Diagram: Level 0
+238,s-fig,27,Figure 17 — Data Flow Diagram: Level 0,element,Android Patient Tracker: النظام كله كعملية واحدة (الدائرة في النص).
+239,s-fig,27,Figure 17 — Data Flow Diagram: Level 0,element,Doctor: entity خارجي فوق.
+240,s-fig,27,Figure 17 — Data Flow Diagram: Level 0,element,Patient: entity خارجي على الشمال.
+241,s-fig,27,Figure 17 — Data Flow Diagram: Level 0,element,Administrator: entity خارجي على اليمين.
+242,s-fig,27,Figure 17 — Data Flow Diagram: Level 0,element,"Medical Record, Medication: من الدكتور للنظام."
+243,s-fig,27,Figure 17 — Data Flow Diagram: Level 0,element,"Patient Details, Appointment: من النظام للدكتور."
+244,s-fig,27,Figure 17 — Data Flow Diagram: Level 0,element,"Appointment Request, Lab Results: من المريض للنظام."
+245,s-fig,27,Figure 17 — Data Flow Diagram: Level 0,element,"Appointment Status, Medication: من النظام للمريض."
+246,s-fig,27,Figure 17 — Data Flow Diagram: Level 0,element,Accounts and Appointment Details: من الأدمن للنظام.
+247,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,caption,Data Flow Diagram: Level 1
+248,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,Admin: entity الأدمن، وبيتعامل مع عمليات الأدمن التلاتة.
+249,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,1.0 Log in (Admin): تسجيل دخول الأدمن.
+250,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,2.0 Manage Accounts: إدارة الحسابات.
+251,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,3.0 Manage Appointment: إدارة المواعيد.
+252,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,Account Details/Managment Request: اللي الأدمن بيبعته لـ Manage Accounts.
+253,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,Account information /Confirmation: اللي بيرجع للأدمن.
+254,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,Appointment Details / Appointment Information: بيانات الميعاد داخلة وخارجة.
+255,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,Log in credentails / Log in results: بيانات الدخول ونتيجتها.
+256,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,Doctor: entity الدكتور.
+257,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,1.0 Log in (Doctor): تسجيل دخول الدكتور.
+258,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,2.0 View appointment schedule: عرض جدول المواعيد.
+259,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,3.0 View patien details: عرض بيانات المريض.
+260,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,4.0 Pescribe Medication: كتابة الدوا.
+261,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,5.0 Update medical records: تحديث السجل الطبي.
+262,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,Schedule request / Appointment schedule: طلب الجدول والجدول الراجع.
+263,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,Patien details request / Patien information: طلب بيانات المريض والبيانات الراجعة.
+264,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,Prescription details / Prescription confirmation: تفاصيل الروشتة وتأكيدها.
+265,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,Updated medical information / Update confirmation: تحديث السجل وتأكيده.
+266,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,Patient: entity المريض.
+267,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,1.0 Register Account: إنشاء حساب.
+268,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,2.0 Log in (Patient): دخول المريض.
+269,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,3.0 Book Appointment: حجز ميعاد.
+270,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,4.0 View update personal details: عرض وتعديل البيانات.
+271,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,5.0 View Medication: عرض الدوا.
+272,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,6.0 Make Payment: الدفع.
+273,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,7.0 Manage appointment: إلغاء أو تغيير الميعاد.
+274,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,Registration Details / Registraton confirmation: بيانات التسجيل وتأكيدها.
+275,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,Appointment Request / Appointment Confirmation: طلب الحجز وتأكيده.
+276,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,View / Update details Request / Personal Details / Updated personal details: طلب البيانات والبيانات الراجعة.
+277,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,Medication Request / Medication: طلب الدوا والدوا الراجع.
+278,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,Payment Request / Payment Confirmation: طلب الدفع وتأكيده.
+279,s-fig,27,Figure 18 — Data Flow Diagram: Level 1,element,Cancel / Change appointment Request / Cancel / cgange appointment Confirmation: طلب الإلغاء أو التغيير وتأكيده.
+280,s-fig,28,Figure 19 — Class Diagram,caption,Class Diagram
+281,s-fig,28,Figure 19 — Class Diagram,element,"Patient: خصائص: patientID, name, userName, email, password, gender, dateOfBirth, phone. عمليات: register(), updateDetails(), viewMedication(), bookAppointment(), pay()."
+282,s-fig,28,Figure 19 — Class Diagram,element,"Doctor: خصائص: doctorID, name, Specialization, email, userName, password. عمليات: prescribeMedication(), viewPatientDetails(), addOrUpdateMedicalRecord()."
+283,s-fig,28,Figure 19 — Class Diagram,element,"Medication: خصائص: medicationID, name. مفيش جرعة هنا، الجرعة على الروشتة."
+284,s-fig,28,Figure 19 — Class Diagram,element,"MedicalRecord: خصائص: recordID, patientID, date, previousInjuries, existingDiseases, doctorID."
+285,s-fig,28,Figure 19 — Class Diagram,element,"Appointment: خصائص: appointmentID, patientID, doctorID, date, time, paymentMethod, paymentStatus, location, status, amount. عمليات: scheduleAppointment(), cancelAppointment(), changeAppointment(), confirmAppointment()."
+286,s-fig,28,Figure 19 — Class Diagram,element,"Prescription: خصائص: prescriptionID, doctorID, patientID, medicationID, date, dosage / instructions. عمليات: viewPrescription()."
+287,s-fig,28,Figure 19 — Class Diagram,element,"Administrator: خصائص: adminID, userName, password, contactInfo. عمليات: manageAppointment(), manageUserAccounts()."
+288,s-fig,28,Figure 19 — Class Diagram,element,Go to: العلاقة بين Patient و Doctor، والطرفين * و *.
+289,s-fig,28,Figure 19 — Class Diagram,element,Books: Patient بيحجز Appointment: 1 من ناحية المريض و 0..* من ناحية المواعيد.
+290,s-fig,28,Figure 19 — Class Diagram,element,Owns: Patient بيملك MedicalRecord: 1 و 0..*.
+291,s-fig,28,Figure 19 — Class Diagram,element,Check: Doctor بيتحقق من MedicalRecord: 1 و 1.
+292,s-fig,28,Figure 19 — Class Diagram,element,Has: Doctor عنده Appointment: 1 و *.
+293,s-fig,28,Figure 19 — Class Diagram,element,Issued by: Prescription صادرة من Doctor: * و 1.
+294,s-fig,28,Figure 19 — Class Diagram,element,Prescribed for: Prescription متوصّفة لـ Patient: * و 1.
+295,s-fig,28,Figure 19 — Class Diagram,element,Refers to: Prescription بتشير لـ Medication: * و 1.
+296,s-fig,28,Figure 19 — Class Diagram,element,Manages: Administrator بيدير Appointment: 1 و *.
+297,s-fig,28,Figure 19 — Class Diagram,element,manage account (×2): Administrator بيدير حساب Patient و حساب Doctor: 1 و *.
+298,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,caption,Sequence Diagram: Patient Appointments
+299,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,Patient: الفاعل.
+300,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,:Appointment Page: الصفحة اللي المريض بيتعامل معاها.
+301,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,:Database: قاعدة البيانات.
+302,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,1: selectDoctor(doctorID): المريض يختار الدكتور.
+303,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,2: getAvailableAppointments(doctorID): الصفحة تطلب المواعيد المتاحة.
+304,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,3: return availableAppointments: المواعيد ترجع من الداتابيز.
+305,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,4: displatAvailableAppointments: عرض المواعيد للمريض (الاسم زي ما هو مكتوب في المصدر).
+306,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,"5: bookAppointment (doctorID,Appointment): طلب الحجز."
+307,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,"6: saveAppointment (doctorID,Appointment): حفظ الحجز."
+308,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,7: return bookingConfirmation: تأكيد الحجز.
+309,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,"8: displayMessage(""Appointment Booked""): رسالة للمريض."
+310,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,"alt · action == ""Cancel"": فرع الإلغاء."
+311,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,9: cancelAppointment(appointmentID): طلب الإلغاء.
+312,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,10: deleteAppointment(appointmentID): حذف الميعاد.
+313,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,11: cancellationConfirmation: تأكيد الإلغاء.
+314,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,"12: displayMessage(""Appointment Cancelled""): رسالة الإلغاء."
+315,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,"alt · action == ""Reschedule"": فرع التغيير."
+316,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,13: rescheduleAppointment(appointmentID): طلب التغيير.
+317,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,14: getAvailableAppointments(doctorID): جلب المواعيد المتاحة تاني.
+318,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,15: return availableAppointments: المواعيد ترجع.
+319,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,16: displatAvailableAppointments: عرضها للمريض.
+320,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,17: selectNewAppointment: اختيار الميعاد الجديد.
+321,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,18: updateAppointment(appointmentID): تحديث الميعاد.
+322,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,19: rescheduleConfirmation: تأكيد التغيير.
+323,s-fig,29,Figure 20 — Sequence Diagram: Patient Appointments,element,"20: displayMessage (""Appointment Rescheduled""): رسالة التغيير."
+324,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,caption,Sequence Diagram: Patient Payment
+325,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,Patient: الفاعل.
+326,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,:Patient Page: صفحة المريض.
+327,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,:Payment Page: صفحة الدفع.
+328,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,:Database: قاعدة البيانات.
+329,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,1: selectAppointmentToPay(appointmentID): اختيار الميعاد المطلوب دفعه.
+330,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,2: openPaymentPage(appointmentID): فتح صفحة الدفع.
+331,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,3: getPaymentPage(appointmentID): جلب بيانات صفحة الدفع.
+332,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,4: return paymentDetails(appointmentID): تفاصيل الدفع ترجع.
+333,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,5: displayPaymentDetails(amount): عرض المبلغ.
+334,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,6: displayPaymentOptions(): عرض اختيارات الدفع.
+335,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,7: selectPaymentMethod(): اختيار طريقة الدفع.
+336,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,"alt · paymentMethod==""Cash"": فرع الكاش."
+337,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,8: setPendingCashPayment(appointmentID): تسجيل الدفع الكاش بحالة Pending.
+338,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,9: return confirmation: تأكيد.
+339,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,"10: displayMessage(""Please Pay at the clinic""): رسالة الدفع في العيادة."
+340,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,"alt · paymentMethod==""Card"": فرع الكارت."
+341,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,11: displayCardForm(): عرض فورم الكارت.
+342,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,12: enterCardDetails(cardInfo): إدخال بيانات الكارت.
+343,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,"13: processCardPayment(appointmentID,cardInfo): معالجة الدفع بالكارت."
+344,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,14: return paymentSuccess: نجاح الدفع.
+345,s-fig,30,Figure 21 — Sequence Diagram: Patient Payment,element,"15: displaySuccessMessage(""Payment Successful""): رسالة النجاح."
+346,s-fig,31,Figure 22 — Sequence Diagram: Administrator Manage Accounts,caption,Sequence Diagram: Administrator Manage Accounts
+347,s-fig,31,Figure 22 — Sequence Diagram: Administrator Manage Accounts,element,Administrator: الفاعل.
+348,s-fig,31,Figure 22 — Sequence Diagram: Administrator Manage Accounts,element,:Admin Page: صفحة الأدمن.
+349,s-fig,31,Figure 22 — Sequence Diagram: Administrator Manage Accounts,element,:Database: قاعدة البيانات.
+350,s-fig,31,Figure 22 — Sequence Diagram: Administrator Manage Accounts,element,1: OpenManageAccounts(): فتح إدارة الحسابات.
+351,s-fig,31,Figure 22 — Sequence Diagram: Administrator Manage Accounts,element,2: getAccounts: جلب الحسابات.
+352,s-fig,31,Figure 22 — Sequence Diagram: Administrator Manage Accounts,element,3: accountsList: قايمة الحسابات ترجع.
+353,s-fig,31,Figure 22 — Sequence Diagram: Administrator Manage Accounts,element,4: displayAcoounts(): عرض الحسابات (الاسم زي ما هو في المصدر).
+354,s-fig,31,Figure 22 — Sequence Diagram: Administrator Manage Accounts,element,5: updateAccount(accountData): تعديل بيانات حساب.
+355,s-fig,31,Figure 22 — Sequence Diagram: Administrator Manage Accounts,element,6: saveAccount(accountData): حفظ التعديل.
+356,s-fig,31,Figure 22 — Sequence Diagram: Administrator Manage Accounts,element,7: accountUpdated: تأكيد التحديث.
+357,s-fig,31,Figure 22 — Sequence Diagram: Administrator Manage Accounts,element,8: showSuccessMessage: رسالة نجاح.
+358,s-fig,32,Figure 23 — Sequence Diagram: Administrator Manage Appointments,caption,Sequence Diagram: Administrator Manage Appointments
+359,s-fig,32,Figure 23 — Sequence Diagram: Administrator Manage Appointments,element,Administrator: الفاعل.
+360,s-fig,32,Figure 23 — Sequence Diagram: Administrator Manage Appointments,element,:Admin Page: صفحة الأدمن.
+361,s-fig,32,Figure 23 — Sequence Diagram: Administrator Manage Appointments,element,:Database: قاعدة البيانات.
+362,s-fig,32,Figure 23 — Sequence Diagram: Administrator Manage Appointments,element,1: openAppointmentsPage(): فتح صفحة المواعيد.
+363,s-fig,32,Figure 23 — Sequence Diagram: Administrator Manage Appointments,element,2: getAllAppointments(): جلب كل المواعيد.
+364,s-fig,32,Figure 23 — Sequence Diagram: Administrator Manage Appointments,element,3: return AppointmentsList: قايمة المواعيد ترجع.
+365,s-fig,32,Figure 23 — Sequence Diagram: Administrator Manage Appointments,element,4: displayAppointments: عرض المواعيد.
+366,s-fig,32,Figure 23 — Sequence Diagram: Administrator Manage Appointments,element,5: updateAppointment: طلب تعديل الميعاد.
+367,s-fig,32,Figure 23 — Sequence Diagram: Administrator Manage Appointments,element,6: updateAppointment: حفظ التعديل في الداتابيز.
+368,s-fig,32,Figure 23 — Sequence Diagram: Administrator Manage Appointments,element,7: return updateSuccess: نجاح التعديل.
+369,s-fig,32,Figure 23 — Sequence Diagram: Administrator Manage Appointments,element,8: displaySuccessMessage: رسالة نجاح.
+370,s-fig,32,Figure 23 — Sequence Diagram: Administrator Manage Appointments,element,9: cancelAppointment: طلب إلغاء الميعاد.
+371,s-fig,32,Figure 23 — Sequence Diagram: Administrator Manage Appointments,element,10: deleteAppointment(Appointment ID): حذف الميعاد.
+372,s-fig,32,Figure 23 — Sequence Diagram: Administrator Manage Appointments,element,11: return cancelSuccess: نجاح الإلغاء.
+373,s-fig,32,Figure 23 — Sequence Diagram: Administrator Manage Appointments,element,12: displaySuccessMessage: رسالة نجاح.
+374,s-fig,33,Figure 24 — Sequence Diagram: Doctor,caption,Sequence Diagram: Doctor
+375,s-fig,33,Figure 24 — Sequence Diagram: Doctor,element,Doctor: الفاعل.
+376,s-fig,33,Figure 24 — Sequence Diagram: Doctor,element,:Doctor Page: صفحة الدكتور.
+377,s-fig,33,Figure 24 — Sequence Diagram: Doctor,element,:Database: قاعدة البيانات.
+378,s-fig,33,Figure 24 — Sequence Diagram: Doctor,element,1: openMedicalRecords(Patient ID): فتح سجل المريض.
+379,s-fig,33,Figure 24 — Sequence Diagram: Doctor,element,2: getMedicalRecords(Patient ID): جلب السجلات.
+380,s-fig,33,Figure 24 — Sequence Diagram: Doctor,element,3: return medicalRecords: السجلات ترجع.
+381,s-fig,33,Figure 24 — Sequence Diagram: Doctor,element,4: displayMedicalRecords (): عرض السجلات.
+382,s-fig,33,Figure 24 — Sequence Diagram: Doctor,element,"5: add/update medicalRecords (Patient ID,recordData): إضافة أو تعديل السجل."
+383,s-fig,33,Figure 24 — Sequence Diagram: Doctor,element,"6: add/update medicalRecords (Patient ID,recordData): حفظ التغيير في الداتابيز."
+384,s-fig,33,Figure 24 — Sequence Diagram: Doctor,element,7: return saveSuccess: نجاح الحفظ.
+385,s-fig,33,Figure 24 — Sequence Diagram: Doctor,element,8: displaySuccessMessage: رسالة نجاح.
+386,s-fig,34,Figure 25 — State Diagram: Account Registration,caption,State Diagram: Account Registration
+387,s-fig,34,Figure 25 — State Diagram: Account Registration,element,App Open: الحالة الأولى.
+388,s-fig,34,Figure 25 — State Diagram: Account Registration,element,Don't Have Account: انتقال للتسجيل.
+389,s-fig,34,Figure 25 — State Diagram: Account Registration,element,Already Have Account: انتقال للدخول.
+390,s-fig,34,Figure 25 — State Diagram: Account Registration,element,Registration: حالة التسجيل.
+391,s-fig,34,Figure 25 — State Diagram: Account Registration,element,Invalid: حالة البيانات الغلط.
+392,s-fig,34,Figure 25 — State Diagram: Account Registration,element,Invalid Email or Password: الانتقال لـ Invalid.
+393,s-fig,34,Figure 25 — State Diagram: Account Registration,element,Enter New Details: رجوع من Invalid للتسجيل.
+394,s-fig,34,Figure 25 — State Diagram: Account Registration,element,Verification: حالة التحقق بكود الإيميل.
+395,s-fig,34,Figure 25 — State Diagram: Account Registration,element,Verification Code Sent: انتقال من التسجيل للتحقق.
+396,s-fig,34,Figure 25 — State Diagram: Account Registration,element,Verification Failed: حالة فشل التحقق.
+397,s-fig,34,Figure 25 — State Diagram: Account Registration,element,Verification Code Not Entered/Wrong: الانتقال لـ Verification Failed.
+398,s-fig,34,Figure 25 — State Diagram: Account Registration,element,New Verification Code Sent: رجوع من الفشل للتحقق تاني.
+399,s-fig,34,Figure 25 — State Diagram: Account Registration,element,Verified: حالة الحساب المتحقق منه.
+400,s-fig,34,Figure 25 — State Diagram: Account Registration,element,Verification Code Entered: انتقال من التحقق لـ Verified.
+401,s-fig,34,Figure 25 — State Diagram: Account Registration,element,Account Registered: نهاية ناجحة.
+402,s-fig,34,Figure 25 — State Diagram: Account Registration,element,Login: حالة الدخول.
+403,s-fig,34,Figure 25 — State Diagram: Account Registration,element,Login Successful: نهاية الدخول.
+404,s-fig,35,Figure 26 — State Diagram: User Workflow,caption,State Diagram: User Workflow
+405,s-fig,35,Figure 26 — State Diagram: User Workflow,element,First time: بداية التسجيل.
+406,s-fig,35,Figure 26 — State Diagram: User Workflow,element,Register: التسجيل.
+407,s-fig,35,Figure 26 — State Diagram: User Workflow,element,Account Verified: الحساب اتحقق منه.
+408,s-fig,35,Figure 26 — State Diagram: User Workflow,element,Already have account: بداية الدخول.
+409,s-fig,35,Figure 26 — State Diagram: User Workflow,element,Login: الدخول.
+410,s-fig,35,Figure 26 — State Diagram: User Workflow,element,Role?: قرار الدور.
+411,s-fig,35,Figure 26 — State Diagram: User Workflow,element,Administrator: مسار الأدمن.
+412,s-fig,35,Figure 26 — State Diagram: User Workflow,element,Manage Accounts/Appointments: إدارة الحسابات والمواعيد.
+413,s-fig,35,Figure 26 — State Diagram: User Workflow,element,Doctor / Patient: مسار الدكتور والمريض.
+414,s-fig,35,Figure 26 — State Diagram: User Workflow,element,View Data: عرض البيانات.
+415,s-fig,35,Figure 26 — State Diagram: User Workflow,element,Update Data: تحديث البيانات.
+416,s-fig,35,Figure 26 — State Diagram: User Workflow,element,Data Saved: البيانات اتحفظت.
+417,s-fig,35,Figure 26 — State Diagram: User Workflow,element,Pay: مسار الدفع.
+418,s-fig,35,Figure 26 — State Diagram: User Workflow,element,Payment Process: عملية الدفع.
+419,s-fig,35,Figure 26 — State Diagram: User Workflow,element,Payment Confirmed: الدفع اتأكد.
+420,s-fig,35,Figure 26 — State Diagram: User Workflow,element,Logout: الخروج، ونهاية الفلو.
+421,s-fig,36,Figure 27 — State Diagram: Appointment,caption,State Diagram: Appointment
+422,s-fig,36,Figure 27 — State Diagram: Appointment,element,Appointment Requested: الميعاد اتطلب.
+423,s-fig,36,Figure 27 — State Diagram: Appointment,element,Available: الميعاد متاح.
+424,s-fig,36,Figure 27 — State Diagram: Appointment,element,Not Available: الميعاد مش متاح.
+425,s-fig,36,Figure 27 — State Diagram: Appointment,element,Select Another Date: اختيار تاريخ تاني، ويرجع للطلب.
+426,s-fig,36,Figure 27 — State Diagram: Appointment,element,Appointment Pending: مستني موافقة الدكتور.
+427,s-fig,36,Figure 27 — State Diagram: Appointment,element,Doctor Approval: موافقة الدكتور.
+428,s-fig,36,Figure 27 — State Diagram: Appointment,element,Appointment Confirmed: الميعاد اتأكد.
+429,s-fig,36,Figure 27 — State Diagram: Appointment,element,Visit completed: الزيارة خلصت.
+430,s-fig,36,Figure 27 — State Diagram: Appointment,element,Appiontment Completed: الميعاد اكتمل (الاسم زي ما هو في المصدر).
+431,s-fig,36,Figure 27 — State Diagram: Appointment,element,Cancel: إلغاء.
+432,s-fig,36,Figure 27 — State Diagram: Appointment,element,Appointment Cancelled: الميعاد اتلغى.
+433,s-fig,36,Figure 27 — State Diagram: Appointment,element,Reschedule: إعادة جدولة.
+434,s-fig,36,Figure 27 — State Diagram: Appointment,element,Appointment Rescheduled: الميعاد اتعادت جدولته.
+435,s-fig,36,Figure 27 — State Diagram: Appointment,element,Select New Date: اختيار تاريخ جديد، ويرجع لـ Pending.
+436,s-fig,37,Figure 28 — Entity Relationship Diagram (ERD),caption,Entity Relationship Diagram (ERD)
+437,s-fig,37,Figure 28 — Entity Relationship Diagram (ERD),element,"Doctor: doctorID, name, Specialization, email, userName, password."
+438,s-fig,37,Figure 28 — Entity Relationship Diagram (ERD),element,"Patient: patientID, name, gender, phone, email, userName, password, dateOfBirth."
+439,s-fig,37,Figure 28 — Entity Relationship Diagram (ERD),element,"Appointment: appointmentID, patientID, doctorID, date, time, status, amount, paymentMethod, paymentStatus, location."
+440,s-fig,37,Figure 28 — Entity Relationship Diagram (ERD),element,"MedicalRecord: recordID, patientID, doctorID, date, previousInjuries, existingDiseases."
+441,s-fig,37,Figure 28 — Entity Relationship Diagram (ERD),element,"Prescription: prescriptionID, doctorID, patientID, medicationID, date, dosage / instructions."
+442,s-fig,37,Figure 28 — Entity Relationship Diagram (ERD),element,"Medication: medicationID, name."
+443,s-fig,37,Figure 28 — Entity Relationship Diagram (ERD),element,"Administrator: adminID, userName, password, contactInfo."
+444,s-fig,37,Figure 28 — Entity Relationship Diagram (ERD),element,Has: علاقة بين Doctor و Appointment.
+445,s-fig,37,Figure 28 — Entity Relationship Diagram (ERD),element,Books: علاقة بين Patient و Appointment.
+446,s-fig,37,Figure 28 — Entity Relationship Diagram (ERD),element,Owns: علاقة بين Patient و MedicalRecord.
+447,s-fig,37,Figure 28 — Entity Relationship Diagram (ERD),element,Check: علاقة بين Doctor و MedicalRecord.
+448,s-fig,37,Figure 28 — Entity Relationship Diagram (ERD),element,Issued by: علاقة بين Prescription و Doctor.
+449,s-fig,37,Figure 28 — Entity Relationship Diagram (ERD),element,Prescribed for: علاقة بين Prescription و Patient.
+450,s-fig,37,Figure 28 — Entity Relationship Diagram (ERD),element,Refers to: علاقة بين Prescription و Medication.
+451,s-fig,37,Figure 28 — Entity Relationship Diagram (ERD),element,Manages: علاقة بين Administrator و Appointment.
+452,s-3-2,7,,use-case,Sign up — actor: Patient
+453,s-3-2,7,,use-case,Sign up — precondition: المستخدم لازم يكون نزّل التطبيق الأول.
+454,s-3-2,7,,use-case,Sign up — result: حالة النظام: الحساب اتعمل، ومستني التحقق (pending verification).
+455,s-3-2,7,,use-case,Sign up — normal flow: يكتب الاسم واسم المستخدم / يكتب الإيميل ورقم التليفون / يكتب تاريخ الميلاد والنوع / يكتب الباسورد / يأكّد الباسورد / يدوس Register / يدخل كود التحقق اللي اتبعت على الإيميل (use case 3)
+456,s-3-2,7,,use-case,Sign up — alternative: مفيش — الإيميل أو الباسورد الغلط بيتم معالجته في use case 3 (Validation).
+457,s-3-2,7,,use-case,"Login — actor: Patient, Doctor and Administrator"
+458,s-3-2,7,,use-case,Login — precondition: المستخدم عنده حساب.
+459,s-3-2,7,,use-case,Login — result: حالة النظام: المستخدم داخل، والجلسة مفتوحة.
+460,s-3-2,7,,use-case,Login — normal flow: يكتب اسم المستخدم / يكتب الباسورد / يدوس Login
+461,s-3-2,7,,use-case,Login — alternative: اسم المستخدم أو الباسورد غلط، فيدخّلهم تاني.
+462,s-3-2,7,,use-case,Validation — actor: Patient
+463,s-3-2,7,,use-case,Validation — precondition: المستخدم لازم يكون سجّل الأول.
+464,s-3-2,7,,use-case,Validation — result: حالة النظام: الحساب متحقق منه ويقدر يدخل.
+465,s-3-2,7,,use-case,Validation — normal flow: يتأكد إن الإيميل صحيح / يتأكد إن الباسورد صحيح / يتأكد إن الباسورد زي تأكيد الباسورد / يدخل كود التحقق اللي اتبعت على الإيميل
+466,s-3-2,7,,use-case,Validation — alternative: إيميل غلط / باسورد غلط / التحقق فشل.
+467,s-3-2,8,,use-case,"Verify user name and password — actor: Patient, Doctor and Administrator"
+468,s-3-2,8,,use-case,Verify user name and password — precondition: المستخدم واقف على شاشة الدخول.
+469,s-3-2,8,,use-case,Verify user name and password — result: حالة النظام: بيانات الدخول متحقق منها، والجلسة اتفتحت.
+470,s-3-2,8,,use-case,Verify user name and password — normal flow: يتأكد إن اسم المستخدم صحيح / يتأكد إن الباسورد صحيح
+471,s-3-2,8,,use-case,Verify user name and password — alternative: اسم المستخدم أو الباسورد غلط، فيدخّلهم تاني.
+472,s-3-2,8,,use-case,View/Update personal details — actor: Patient
+473,s-3-2,8,,use-case,View/Update personal details — precondition: دخل بنجاح (Login successfully).
+474,s-3-2,8,,use-case,View/Update personal details — result: حالة النظام: البيانات الشخصية اتحدّثت في قاعدة البيانات.
+475,s-3-2,8,,use-case,View/Update personal details — normal flow: يتحقق من الباسورد / يعدّل الاسم واسم المستخدم / يعدّل الإيميل ورقم التليفون / يعدّل تاريخ الميلاد والنوع / يعدّل الباسورد / يشوف الحساب
+476,s-3-2,8,,use-case,View/Update personal details — alternative: الباسورد غلط، فيدخّله تاني (Figure 4).
+477,s-3-2,8,,use-case,View medication — actor: Patient
+478,s-3-2,8,,use-case,View medication — precondition: دخل بنجاح.
+479,s-3-2,8,,use-case,View medication — result: حالة النظام: الدوا المتوصّف معروض.
+480,s-3-2,8,,use-case,View medication — normal flow: اسم الدوا / الجرعة والتعليمات
+481,s-3-2,8,,use-case,View medication — alternative: مفيش أدوية (You have no medications).
+482,s-3-2,9,,use-case,Book appointments — actor: Patient
+483,s-3-2,9,,use-case,Book appointments — precondition: دخل بنجاح.
+484,s-3-2,9,,use-case,Book appointments — result: حالة النظام: الميعاد محجوز بحالة Scheduled ومعروض بالتاريخ والوقت والمكان.
+485,s-3-2,9,,use-case,Book appointments — normal flow: يدوّر على دكتور / يشوف المواعيد المتاحة (available slots) / يختار التاريخ والوقت / يأكّد الحجز
+486,s-3-2,9,,use-case,Book appointments — alternative: الدكتور مش متاح، فالمريض يختار دكتور تاني أو ميعاد تاني.
+487,s-3-2,9,,use-case,Cancel/Reschedule Appointment — actor: Patient
+488,s-3-2,9,,use-case,Cancel/Reschedule Appointment — precondition: دخل بنجاح، وعنده ميعاد محجوز أو مجدول أصلاً.
+489,s-3-2,9,,use-case,Cancel/Reschedule Appointment — result: حالة النظام: حالة الميعاد اتغيّرت لـ Cancelled أو Rescheduled، ومعاها التاريخ والوقت والمكان الجديد.
+490,s-3-2,9,,use-case,Cancel/Reschedule Appointment — normal flow: يشوف المواعيد المحجوزة / يختار الميعاد اللي هيلغيه أو يغيّره / يختار إلغاء الميعاد أو يختار تاريخ ووقت جديد / يأكّد التغيير
+491,s-3-2,9,,use-case,Cancel/Reschedule Appointment — alternative: التاريخ أو الوقت الجديد مش متاح، فالنظام يختار ميعاد تاني. أو الإلغاء أو التغيير بره المدة المسموحة، فالنظام يعرض تنبيه ويسيب الميعاد الحالي.
+492,s-3-2,9,,use-case,Upload Lab Results — actor: Patient
+493,s-3-2,9,,use-case,Upload Lab Results — precondition: دخل بنجاح.
+494,s-3-2,9,,use-case,Upload Lab Results — result: حالة النظام: نتيجة التحاليل المرفوعة متخزّنة ومتاحة للدكتور يشوفها.
+495,s-3-2,9,,use-case,Upload Lab Results — normal flow: المريض يختار ملف نتيجة التحاليل / يرفع الملف للنظام / النظام يتحقق من الملف ويحفظه / النظام يعرض رسالة نجاح الرفع
+496,s-3-2,9,,use-case,Upload Lab Results — alternative: لو صيغة الملف غلط، النظام يعرض رسالة خطأ ويطلب ملف تاني. ولو الرفع فشل، يعرض خطأ ويسمح بإعادة المحاولة.
+497,s-3-2,10,,use-case,Payment — actor: Patient
+498,s-3-2,10,,use-case,Payment — precondition: دخل بنجاح، ولازم يكون حاجز ميعاد.
+499,s-3-2,10,,use-case,Payment — result: حالة النظام: الدفع متسجل، Paid للكارت و Pending للكاش لحد ما يتدفع في العيادة.
+500,s-3-2,10,,use-case,Payment — normal flow: يتأكد إن المريض عنده ميعاد / يختار كاش أو كارت (use case 11) / يأكّد الدفع
+501,s-3-2,10,,use-case,Payment — alternative: مفيش ميعاد، فيتحجز الأول. أو الكارت اترفض، فتُدخَّل البيانات تاني (use case 12).
+502,s-3-2,10,,use-case,Cash/Card payment — actor: Patient
+503,s-3-2,10,,use-case,Cash/Card payment — precondition: دخل بنجاح، ولازم يكون حاجز ميعاد.
+504,s-3-2,10,,use-case,Cash/Card payment — result: حالة النظام: الدفع متسجل بطريقته، كارت أو كاش.
+505,s-3-2,10,,use-case,Cash/Card payment — normal flow: يختار كاش أو كارت / لو كارت، يدخل بيانات الكارت / يتأكد إن الكارت صحيح / لو كاش، يدفع في العيادة (الحالة Pending)
+506,s-3-2,10,,use-case,Cash/Card payment — alternative: الكارت مش صحيح، فتُدخَّل البيانات تاني.
+507,s-3-2,10,,use-case,Enter Card Details — actor: Patient
+508,s-3-2,10,,use-case,Enter Card Details — precondition: دخل بنجاح، واختار الكارت كطريقة دفع.
+509,s-3-2,10,,use-case,Enter Card Details — result: حالة النظام: بيانات الكارت اتحقق منها واتحفظت، أو الدفع بالكارت اتأكد.
+510,s-3-2,10,,use-case,Enter Card Details — normal flow: يفتح شاشة بيانات الكارت / يدخل رقم الكارت وتاريخ الانتهاء و CVV / يتأكد إن بيانات الكارت صحيحة / يأكّد ويحفظ أو يعالج الدفع بالكارت
+511,s-3-2,10,,use-case,Enter Card Details — alternative: البيانات غلط أو الكارت منتهي، فيعرض خطأ ويطلب الإدخال تاني. أو التحقق أو الدفع فشل، فينبّه المريض يعيد المحاولة أو يختار طريقة تانية.
+512,s-3-2,11,,use-case,View patient details — actor: Doctor
+513,s-3-2,11,,use-case,View patient details — precondition: دخل بنجاح.
+514,s-3-2,11,,use-case,View patient details — result: حالة النظام: سجل المريض معروض للدكتور.
+515,s-3-2,11,,use-case,View patient details — normal flow: يدوّر على المريض / يختار المريض / يشوف الاسم وتاريخ الميلاد والسجلات الطبية
+516,s-3-2,11,,use-case,View patient details — alternative: المريض مش موجود، فيدوّر تاني.
+517,s-3-2,11,,use-case,Prescribe medication — actor: Doctor
+518,s-3-2,11,,use-case,Prescribe medication — precondition: دخل بنجاح، وسجل المريض مختار.
+519,s-3-2,11,,use-case,Prescribe medication — result: حالة النظام: الروشتة متخزّنة للمريض.
+520,s-3-2,11,,use-case,Prescribe medication — normal flow: الدكتور يشخّص حالة المريض / يكتب الدوا المناسب
+521,s-3-2,11,,use-case,Add/Update medical records — actor: Doctor
+522,s-3-2,11,,use-case,Add/Update medical records — precondition: دخل بنجاح، وسجل المريض مختار.
+523,s-3-2,11,,use-case,Add/Update medical records — result: حالة النظام: السجل الطبي اتعمل أو اتحدّث.
+524,s-3-2,11,,use-case,Add/Update medical records — normal flow: الدكتور يضيف ويحدّث الحالة الصحية الجديدة
+525,s-3-2,11,,use-case,Add/Update medical records — alternative: مفيش تغيير في الحالة الصحية، فالسجل يفضل زي ما هو.
+526,s-3-2,11,,use-case,View Appointment Schedule — actor: Doctor
+527,s-3-2,11,,use-case,View Appointment Schedule — precondition: دخل بنجاح بحساب دكتور.
+528,s-3-2,11,,use-case,View Appointment Schedule — result: حالة النظام: مواعيد الدكتور المجدولة معروضة بالتاريخ والوقت وبيانات المريض.
+529,s-3-2,11,,use-case,View Appointment Schedule — normal flow: يفتح شاشة جدول المواعيد / يختار التاريخ أو الفلتر (زي اليوم أو الجاي) / يشوف قايمة المواعيد المجدولة
+530,s-3-2,11,,use-case,View Appointment Schedule — alternative: مفيش مواعيد في التاريخ المختار، فيعرض رسالة إن مفيش مواعيد. أو الجدول مش قادر يتحمل بسبب مشكلة اتصال، فيعرض خطأ ويطلب المحاولة تاني.
+531,s-3-2,12,,use-case,Manage accounts — actor: Administrator
+532,s-3-2,12,,use-case,Manage accounts — precondition: دخل بنجاح بحساب أدمن.
+533,s-3-2,12,,use-case,Manage accounts — result: حالة النظام: الحسابات موجودة، والدكتور عنده باسورد مبدئي.
+534,s-3-2,12,,use-case,Manage accounts — normal flow: يتأكد من تسجيل المريض / يعمل أو يدير حساب المريض / يعمل أو يدير حساب الدكتور ويحدّد الباسورد المبدئي
+535,s-3-2,12,,use-case,Manage accounts — alternative: المريض لسه معندوش حساب، فالأدمن بيعمله واحد.
+536,s-3-2,12,,use-case,Manage Appointments — actor: Administrator
+537,s-3-2,12,,use-case,Manage Appointments — precondition: دخل بنجاح بحساب أدمن، وفيه ميعاد واحد محجوز على الأقل.
+538,s-3-2,12,,use-case,Manage Appointments — result: حالة النظام: الميعاد Confirmed أو Cancelled، والمريض أخد التاريخ والوقت والمكان.
+539,s-3-2,12,,use-case,Manage Appointments — normal flow: يتأكد من توفر الدكتور / يجدول الميعاد / يأكّد ويدّي المريض التاريخ والوقت والمكان
+540,s-3-2,12,,use-case,Manage Appointments — alternative: الدكتور مش متاح، فمفيش حجز. أو الميعاد مش قادر يتأكد، فيتلغي.
+541,s-qa,4,,qa,إيه اللي المشروع بيسلّمه بالظبط؟ — تطبيق أندرويد لعيادة واحدة بيدير بيانات المرضى وينظّم شغل العيادة: تسجيل ودخول، بيانات شخصية، حجز وإلغاء وتغيير مواعيد، دفع كاش أو كارت، سجل طبي وروشتة، ورفع نتيجة تحاليل.
+542,s-qa,4,,qa,مين أصحاب المصلحة ومين اللي بيستخدم النظام؟ — تلاتة: Patient و Doctor و Administrator. المريض بيحجز ويدفع ويشوف الدوا، الدكتور بيشوف السجل ويكتب الدوا، والأدمن بيدير الحسابات والمواعيد.
+543,s-qa,3,,qa,إيه اللي بره نطاق المشروع؟ — الملف بيقول إن التطبيق لعيادة واحدة، وكل مستخدم بيشوف وظايف دوره بس. مفيش في الملف أي كلام عن فروع متعددة أو تكامل مع أنظمة مستشفيات أو تأمين طبي.
+544,s-qa,4,,qa,إيه المتطلبات الوظيفية الأساسية؟ — تسجيل بتحقق، دخول، عرض وتعديل البيانات الشخصية، عرض الدوا، حجز وإلغاء وتغيير مواعيد، دفع كاش أو كارت، عرض بيانات المريض وكتابة الدوا وتحديث السجل للدكتور، وإدارة الحسابات والمواعيد للأدمن.
+545,s-qa,4,,qa,إيه متطلبات الجودة (غير الوظيفية) اللي الملف ذكرها؟ — تلاتة بس: وصول سريع لبيانات المريض في قاعدة البيانات، تخزين آمن لبيانات المريض، وكل دور بيشوف وظايفه بس بعد الدخول.
+546,s-qa,4,,qa,إزاي أثبتت الجدوى الاقتصادية؟ — النظام معمول بأدوات الفريق بيستخدمها أصلاً، وبيشتغل على جهاز الأندرويد اللي العيادة عندها، فمفيش أجهزة جديدة.
+547,s-qa,4,,qa,إيه الفرق بين الجدوى التشغيلية والجدوى الفنية هنا؟ — الفنية عن التقنية: تطبيق أندرويد وبيانات في قاعدة بيانات بتقنيات قياسية. التشغيلية عن الاستخدام: تلات أدوار واضحة وكل دور وظايفه صغيرة ومحددة.
+548,s-qa,6,,qa,كام حالة استخدام في النظام؟ — 18 حالة استخدام، منهم حالات مضمّنة بـ include زي Validation و Verify user name and password و Cash/Card Payment، وحالة بـ extend هي Enter Card Details.
+549,s-qa,6,,qa,إيه الفرق بين include و extend في مخططك؟ — include يعني الحالة الأساسية بتحتاج الحالة التانية دايماً: Sign up بتحتاج Validation. extend يعني الحالة بتتوسّع في شرط: Enter Card Details بتحصل بس لو المريض اختار كارت.
+550,s-qa,6,,qa,ليه الـ Logout مش حالة استخدام؟ — لأن الملف بيقول صريح إنها بتنهي الجلسة ومش حالة استخدام مستقلة، فمش مرسومة في المخطط.
+551,s-qa,9,,qa,إيه اللي بيحصل لو المريض حاول يحجز ودكتور مش متاح؟ — في حالة استخدام Book appointments البديل إن المريض يختار دكتور تاني أو ميعاد تاني.
+552,s-qa,10,,qa,"إزاي الدفع بالكاش مختلف عن الكارت في التحليل؟ — الكاش بيتسجل بحالة Pending لحد ما يتدفع في العيادة، والكارت بيتسجل Paid. وفي مخطط التسلسل فيه فرعين: paymentMethod==""Cash"" و paymentMethod==""Card""."
+553,s-qa,7,,qa,إيه اللي بيحصل لو التحقق من كود الإيميل فشل؟ — حالة Validation فيها مسار بديل: التحقق فشل. وفي مخطط الحالات فيه حالة Verification Failed، وليها رجوع بـ New Verification Code Sent.
+554,s-qa,27,,qa,إيه الفرق بين Level 0 و Level 1 في DFD؟ — Level 0 هو الـ context: النظام دايرة واحدة والتلات entities حواليها. Level 1 بيفصّل النظام لعمليات لكل entity: الأدمن 3 عمليات، الدكتور 5، والمريض 7.
+555,s-qa,28,,qa,كام كلاس في مخطط الكلاسات وإيه هما؟ — سبعة: Patient و Doctor و Appointment و Administrator و MedicalRecord و Medication و Prescription.
+556,s-qa,28,,qa,ليه مفيش كلاس User؟ — لأن كل دور له كلاس لوحده بخصائصه وعملياته، وده بيمنع إن دور يشوف بيانات دور تاني. البديل المرفوض كان كلاس User مشترك.
+557,s-qa,28,,qa,ليه مفيش كلاس Slot؟ — لأن المواعيد المتاحة بتتشتق من المواعيد الموجودة، فمش محتاجين نسجّل المواعيد المتاحة ككيانات.
+558,s-qa,28,,qa,فين بتتخزن الجرعة والتعليمات؟ — مع الـ Prescription، ومعاها doctorID و patientID و medicationID. الـ Medication بيحفظ الـ identifier والاسم بس.
+559,s-qa,28,,qa,إيه خصائص كلاس Appointment؟ — appointmentID و patientID و doctorID و date و time و paymentMethod و paymentStatus و location و status و amount.
+560,s-qa,29,,qa,مين بيعمل إيه في مخطط تسلسل المريض؟ — المريض بيطلب من Appointment Page، والصفحة بتتكلم مع Database: getAvailableAppointments و saveAppointment و deleteAppointment و updateAppointment، وكل عملية ليها رسالة تأكيد.
+561,s-qa,36,,qa,إيه حالات الميعاد؟ — Appointment Requested ثم Pending ثم Confirmed، ومنها Completed أو Cancelled، أو Rescheduled اللي بترجع Pending. ولو الميعاد مش متاح: Select Another Date ويرجع للطلب.
+562,s-qa,37,,qa,إيه الكيانات في الـ ERD والـ cardinalities مكتوبة إزاي؟ — نفس السبعة: Doctor و Patient و Appointment و MedicalRecord و Prescription و Medication و Administrator، والـ cardinalities مكتوبة بـ 1 و N.
+563,s-qa,37,,qa,إيه العلاقات في الـ ERD؟ — Has بين Doctor و Appointment، Books بين Patient و Appointment، Owns بين Patient و MedicalRecord، Check بين Doctor و MedicalRecord، Issued by بين Prescription و Doctor، Prescribed for بين Prescription و Patient، Refers to بين Prescription و Medication، و Manages بين Administrator و Appointment.
+564,s-qa,-,,qa,إيه أول شكل في الملف وإيه آخر شكل؟ — أول شكل هو Figure 1: الـ Gantt Chart لجدول المشروع. آخر شكل هو Figure 28: الـ Entity Relationship Diagram.
+565,s-qa,5,,qa,المشروع اشتغل من إمتى لإمتى وكام مرحلة؟ — من 18 نوفمبر لـ 5 ديسمبر 2026، على خمس مراحل: Planning و Analysis و Design و Documentation و Review.
+566,s-qa,5,,qa,كام تاسك في جدول المشروع؟ — 12 تاسك موزّعين على الخمس مراحل، وكل تاسك له Duration و Start و Finish.
+567,s-qa,1,,qa,مين فريق المشروع؟ — ستة أعضاء: Adham Reda و Islam Khedr و Osama Medhat و Amira Essam و Ahmed Mohamed و Amira Mohamed.
+568,s-gloss,1,,glossary,Android Patient Tracker — اسم التطبيق/النظام ككل.
+569,s-gloss,4,,glossary,Stakeholder — صاحب مصلحة في النظام: Patient أو Doctor أو Administrator.
+570,s-gloss,-,,guide,Actor — الفاعل اللي بيتعامل مع حالة الاستخدام.
+571,s-gloss,-,,guide,Use case — وظيفة كاملة بيقدّمها النظام لفاعل.
+572,s-gloss,-,,guide,<<include>> — علاقة بتقول إن الحالة الأساسية بتحتاج الحالة التانية دايماً.
+573,s-gloss,-,,guide,<<extend>> — علاقة بتقول إن الحالة بتتوسّع في شرط معيّن.
+574,s-gloss,-,,guide,Precondition — شرط لازم يتحقق قبل ما الحالة تبدأ.
+575,s-gloss,-,,guide,Post condition — حالة النظام بعد ما الحالة تخلص.
+576,s-gloss,-,,guide,Normal flow — المسار الطبيعي خطوة بخطوة.
+577,s-gloss,-,,guide,Alternative flow — المسار البديل لو حصل استثناء.
+578,s-gloss,13,,glossary,Activity diagram — مخطط بيوصف تدفق خطوات نشاط واحد بقرارات.
+579,s-gloss,13,,glossary,Decision node — معيّن القرار اللي بيقسّم المسار (زي Is valid?).
+580,s-gloss,13,,glossary,Fork / Join — تقسيم المسار لمسارين متوازيين ثم تجميعهما.
+581,s-gloss,27,,glossary,Data Flow Diagram — مخطط بيوضّح العمليات والبيانات المتبادلة مع الـ entities.
+582,s-gloss,27,,glossary,Level 0 DFD — الـ context diagram: النظام كعملية واحدة.
+583,s-gloss,27,,glossary,External entity — جهة بره النظام بتتبادل بيانات معاه.
+584,s-gloss,28,,glossary,Class diagram — مخطط الكلاسات بخصائصها وعملياتها وعلاقاتها.
+585,s-gloss,28,,glossary,Attribute — خاصية داخل الكلاس، زي patientID.
+586,s-gloss,28,,glossary,Operation — دالة داخل الكلاس، زي bookAppointment().
+587,s-gloss,28,,glossary,Multiplicity — عدد المشاركين في طرفي العلاقة: 1 أو * أو 0..*.
+588,s-gloss,29,,glossary,Sequence diagram — مخطط تسلسل بيوضّح الرسائل بين الكائنات بالترتيب الزمني.
+589,s-gloss,29,,glossary,Lifeline — الخط الرأسي اللي بيمثّل كائن في مخطط التسلسل.
+590,s-gloss,29,,glossary,alt fragment — جزء في مخطط التسلسل فيه فروع حسب شرط.
+591,s-gloss,34,,glossary,State diagram — مخطط حالات كيان والانتقالات بين الحالات.
+592,s-gloss,37,,glossary,Entity Relationship Diagram — مخطط الكيانات وخصائصها والعلاقات بينها.
+593,s-gloss,37,,glossary,Cardinality — عدد العلاقات بين كيانين، مكتوب هنا بـ 1 و N.
+594,s-gloss,37,,glossary,Primary key — الخاصية اللي بتميّز كل سجل، زي appointmentID.
+595,s-gloss,5,,glossary,Gantt chart — رسم بارات لجدول المشروع بالأيام.
+596,s-gloss,12,,glossary,Validation — التحقق من صحة البيانات وكود التحقق.
+597,s-gloss,12,,glossary,Pending — حالة الدفع الكاش لحد ما يتدفع في العيادة.
