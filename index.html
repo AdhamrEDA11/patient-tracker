@@ -410,6 +410,18 @@ ul.ntdiff li{margin:0 0 6px}
   .tw.tw--sched tr{padding:10px 4px}
   .tw.tw--sched td{padding-inline:2px!important}
 }
+
+/* the question-bank open/close controls */
+.qa-all{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 16px}
+.qa-all__n{font-size:13px;color:var(--ink3)}
+.btn-mini{font:13px var(--fnt);padding:7px 13px;border-radius:999px;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink2);cursor:pointer}
+.btn-mini:hover{border-color:var(--ink3);color:var(--ink)}
+@media (max-width:560px){
+  .qa-all{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .btn-mini{padding:10px 8px;text-align:center}
+  .qa-all__n{grid-column:1/-1;order:-1;text-align:start}
+}
 </style>
 <style>:root{
   --c000000:#1a1a1a;
