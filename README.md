@@ -1,3 +1,9 @@
+[![The cover of the Patient Tracker overview](images/00-cover.png)](docs/patient-tracker-overview.pdf)
+
+**[Read the overview (PDF)](docs/patient-tracker-overview.pdf)** · two pages: what the guide is, what is in the repository, how it is built and its limits
+
+**[Open the guide](https://adhamreda11.github.io/patient-tracker/)**
+
 # Android Patient Tracker: the defence guide
 
 A single-page guide to the Android Patient Tracker project, built from the final 37-page project file. It walks through the system in the order a discussion does: what the app does, the three actors, every diagram shown and explained element by element, the design decisions with the alternative the file rejects, the schedule, a question bank, and a glossary.
@@ -22,10 +28,12 @@ The page is one self-contained `index.html`: the fonts are embedded and the diag
 ## What is in this repository
 
 ```
-README.md             this file
-index.html            the guide, one self-contained file
-LICENSE               MIT
-images/00-cover.png   cover image, not used by index.html
+README.md                          this file
+index.html                         the guide, one self-contained file
+docs/patient-tracker-overview.pdf  the overview, two pages
+TRACE.csv                          597 rows, each naming the source page it came from
+images/00-cover.png                page 1 of the overview, used as the cover here
+LICENSE                            MIT
 ```
 
 ## How the page is built
