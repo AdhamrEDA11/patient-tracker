@@ -643,7 +643,10 @@ function openViewer(fig){
   var w=parseFloat(svg.getAttribute('width'))||800, h=parseFloat(svg.getAttribute('height'))||600;
   var sw=Math.max(stage.clientWidth-28,200);
   V.w=w; V.s=Math.max(1,sw/w); if(!(V.s>0))V.s=1;   /* never shrink below the drawing's own size: a wide diagram opens at natural scale and pans */
-  apply(); stage.scrollLeft=0; stage.scrollTop=0;
+  apply();
+  /* a wide drawing opens on its own middle: the top-left corner of a big export is usually empty */
+  stage.scrollLeft=Math.max(0,Math.round((V.w*V.s-stage.clientWidth+28)/2));
+  stage.scrollTop=Math.max(0,Math.round((inner.offsetHeight-stage.clientHeight+28)/2));
 }
 function closeViewer(){viewer.classList.remove('on');inner.innerHTML='';document.body.style.overflow='';}
 document.addEventListener('click',function(e){
